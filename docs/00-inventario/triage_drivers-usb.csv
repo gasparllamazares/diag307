@@ -1,0 +1,109 @@
+ruta,nivel,notas
+APPLIC/COMMON/GestComm.dll,B,GestComm v402.5 (2011) usada por MajAppCom; misma API que la de AWRoot\drv: útil para comparar versiones
+APPLIC/DRIVER/ACTIADriverInstaller.dll,C,Instalador de drivers Actia (InstallDriver/RemoveDriver)
+APPLIC/DRIVER/ACTIADriverInstaller.exe,C,Instalador de drivers Actia (SetupDi/devcon)
+APPLIC/DRIVER/ACTIAPnPInstaller.exe,C,Instalador PnP silencioso del driver (versión antigua)
+APPLIC/DRIVER/ACTIA_MAJ_Driver.exe,C,Actualiza VCommUSB.sys y lanza ACTIAPnPInstaller
+APPLIC/DRIVER/GdiPlus.dll,C,Runtime de Microsoft (GDI+)
+APPLIC/DRIVER/PatchFirewallORUS.exe,C,Parche de cortafuegos para ORUS (red); no toca la interfaz
+APPLIC/DRIVER/SetupSilent.exe,C,Instalador silencioso
+APPLIC/DRIVER/VCommUSB.sys,B,"Driver WDM de kernel x86 (XP, DriverWorks) para VID_103A; \DosDevices\VCommUSBDevice<n>; misma lógica de enlace que el UMDF: referencia cruzada"
+APPLIC/DRIVER/cc3250.dll,C,Runtime de Borland C++
+APPLIC/DRIVER/razCodeRRDI.exe,C,Borra el código cliente RRDI del registro (licencia); no toca la interfaz
+APPLIC/LEXIA/MajAppCom/CW3215.DLL,C,Runtime de Borland C++Builder
+APPLIC/LEXIA/MajAppCom/MajAppCom.exe,C,GUI (C++Builder) del PSA Interface Checker; la lógica está en majcom.dll
+APPLIC/LEXIA/MajAppCom/majcom.dll,B,"Backend del ""PSA Interface Checker"": versión de firmware, referencia/número de serie de la placa y telecarga de firmware vía GestComm; riesgo regla 8"
+AWRoot/bin/fi/AWCore_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/AWCtxt_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/AWFInterpreter_vc80.exe,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/AWMMIMngr_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/AWNotif_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/AWSssPrx_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/AWTraceMngr_vc80.dll,B,"Gestor de trazas de Diagbox; cifra las trazas traceTool (XML-Enc AES-256-CBC, C_TraceManager::CipherData); clave para leer trazas en fase 3"
+AWRoot/bin/fi/BTEnum.exe,C,Enumeración de dispositivos Bluetooth (devcon)
+AWRoot/bin/fi/Drv_BB32.dll,C,API de la placa BBP (sobre GestBBP)
+AWRoot/bin/fi/EDiagServices.dll,C,Servicios de red eDiag
+AWRoot/bin/fi/ExpressionInterpreter_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/FaultLogReportLibU_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/FncXML_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/GUI_DescrLibU_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/GestBBP.dll,C,"Otra placa Actia (BBP, PID F002); misma pila VCommUsb (GUID/IOCTL): solo referencia secundaria"
+AWRoot/bin/fi/GestMes.dll,C,"Placa de medida Actia (CMES, PID F001); misma pila VCommUsb: solo referencia secundaria"
+AWRoot/bin/fi/IrMid32.dll,C,Comunicación por puerto serie/IR (otro equipo)
+AWRoot/bin/fi/Mesure32.dll,C,API de la placa de medida (osciloscopio/multímetro) sobre GestMes
+AWRoot/bin/fi/NvpReportLibU_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/SeravAccess.dll,C,Acceso a servidor PSA (stcapi): telecodificación/descargas en línea
+AWRoot/bin/fi/Stream_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/TurboDiag.exe,C,"Herramienta .NET de terceros (licencias ""TurboDiag""); ajena a Actia; no ejecutar"
+AWRoot/bin/fi/UpdInter.dll,C,Actualizaciones por Internet (majdiag.actia.fr)
+AWRoot/bin/fi/UsbDrv.dll,C,Driver de usuario antiguo para \\.\DiagCom0/DiagMes0 (ASDE/MMC); no es la Lexia 3
+AWRoot/bin/fi/VDA_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/XMLTraceGenU_vc80.dll,B,Generador de XML de traza (cabecera/contenido) usado por AWTraceMngr; formato de las trazas traceTool
+AWRoot/bin/fi/actialc.dll,C,Licencias/activación (exports ofuscados)
+AWRoot/bin/fi/adn/Qt5Core.dll,C,Runtime Qt5
+AWRoot/bin/fi/adn/Qt5Network.dll,C,Runtime Qt5
+AWRoot/bin/fi/adn/Qt5Xml.dll,C,Runtime Qt5
+AWRoot/bin/fi/adn/libadn.dll,C,Actualizaciones (sucesor de UpdInter)
+AWRoot/bin/fi/cache/ACReportLibU_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/ATProcessor_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/AWECUFrames_vc80.dll,C,Modelo de tramas ECU del motor AWF de Diagbox; fuera del camino de PP2000
+AWRoot/bin/fi/cache/AWVehDataLibU_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/DTC32_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/DTCDataLibU_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/DTCProcessor_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/ECUCommTraceU_vc80.dll,B,Modelo XML de tramas ECU de las trazas (CECUFrame/CECUFrames); sirve para interpretar trazas de Diagbox
+AWRoot/bin/fi/cache/FncCom_vc80.dll,C,Funciones de comunicación del motor AWF de Diagbox (sobre actbd32fbvc); fuera del camino de PP2000
+AWRoot/bin/fi/cache/FncMPM_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/GreenLibLibU_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/IdentificationDataLibU_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/KeyMgt.dll,C,Claves de licencia/bloqueo
+AWRoot/bin/fi/cache/MpmXmlLogger_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/POLUX_OA.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.TagMngr_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.services.FAC_vc80.dll,C,Librería del motor AWF de Diagbox (informes/DTC/datos); fuera del camino USB y de PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.DiagObjECUComm_vc80.dll,C,Objetos de diagnóstico ECU de Diagbox; fuera del camino de PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.DiagScreen_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.ECUComm_vc80.dll,C,Servicio de comunicación ECU de Diagbox (ECUCommService); PP2000 no lo usa: revisar solo si la fase 1 demuestra que el 307 pasa por aquí
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.GuiPSA_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.MMI_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.MathAndLogic_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.Measure_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.Modernisation_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.PortailPSA_vc80.dll,B,"Tag de Diagbox que lanza PP2000/Lexia (C_Tag_LaunchPSAData) y comprueba/actualiza la VCI (CheckVCIPresence, DBX_UpdateVCI): traspaso Diagbox->PP2000 y riesgo regla 8"
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.Supervisor_vc80 .dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.Supervisor_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.VehMaintenance.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.WebSocketSrv_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/fr.actia.AWF.tags.Xpert_vc80.dll,C,Tag del motor de diagramas de Diagbox (AWF); el 307 lo atiende PP2000
+AWRoot/bin/fi/cache/wkhtmltox.dll,C,wkhtmltox (HTML a PDF)
+AWRoot/bin/fi/fr.actia.AWF.tags.core_vc80.dll,C,"Núcleo del motor de diagramas de Diagbox (AWF: contexto, MMI, XML); fuera del camino USB"
+AWRoot/bin/fi/libeay32.dll,C,OpenSSL
+AWRoot/bin/fi/ssleay32.dll,C,OpenSSL
+AWRoot/bin/fi/stdsoap2.dll,C,gSOAP (red)
+AWRoot/drv/BTPair.dll,C,Emparejamiento Bluetooth del Add-On BT; fuera del camino USB
+AWRoot/drv/GestComm.dll,A,Abre la Lexia 3 (SetupDi GUID {75A835F4-...} + CreateFile + DeviceIoControl 0x22200C/0x222010); la usa PP2000 vía CommCAL (Gestcomm_Path=\AWRoot\drv); arma la cabecera de 12 bytes y comandos de sistema SUPER.PC
+AWRoot/drv/GestProt.dll,B,"Gestión de ficheros de protocolo/configuración en el PC (CP_Can*, LoadProt/GetEntireReq) para el camino PassThru de GestComm; ayuda a entender P_*.pro"
+AWRoot/drv/LpcFlash.dll,C,Flasheo por bootloader serie de micros NXP LPC (Add-On BT)
+AWRoot/drv/MajDevice.dll,B,"Actualización de firmware/reset de la VCI (StartFwFlash, DownloadDevice, VciReset) vía GestComm; riesgo regla 8: entender para no disparar"
+AWRoot/drv/PCMToJ2534.dll,C,"Puente PCM->J2534 para otras VCI (PassThru XS 2G, MDI, Mongoose)"
+AWRoot/drv/PCManager.dll,C,Capa D-PDU API (PCM_*) para VCI de terceros; el 307 va por PP2000+GestComm
+AWRoot/drv/PDUXMLnt.dll,C,Lector de MDF/CDF XML (D-PDU API)
+AWRoot/drv/UlpConv.dll,C,"Conversión de ficheros de flasheo (S-record, VBF, Fiat); flasheo fuera de alcance"
+AWRoot/drv/VCIAccess.dll,B,API de alto nivel sobre GestComm (_openSession/_bindProtocol/_writeAndRead/_changeComParam); carga P_*.pro; cliente de referencia del juego de comandos
+AWRoot/drv/VPassRS2.dll,C,Enlace serie/Bluetooth del Add-On BT (RS_Init/RS_DeviceIoControl); fuera del camino USB
+AWRoot/drv/expatnt.dll,C,Expat (parser XML de terceros)
+AWRoot/drv/pt4xsev.dll,B,Misma API que VCIAccess pero sobre J2534 (MDI/VTX); interpreta los descriptores de protocolo (.pro) en el PC: documenta su significado
+AWRoot/drv/vci1400.exe,C,Versión anterior de vci1417.exe (VCi.exe); basta con analizar la 1417
+AWRoot/drv/vci1417.exe,B,"VCi.exe de Actia (CLI de prueba de la VCI vía VCIAccess): protocolos KWP2000 PSA, PSA2, DiagOnCAN, UDS; /l log de comunicación; útil para capturas controladas en la VM (solo opciones de lectura)"
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/ACTIAPnPInstaller.exe,C,"Instalador PnP del paquete UMDF (ACTIAPnPInstaller 3.1, DIFx)"
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/amd64/DPInst.exe,C,DPInst de Microsoft (instalador de paquetes de drivers)
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/AMD64/VCommUsb.dll,A,"Driver UMDF x64 instalado en la VM (oem2.inf, idéntico a System32\drivers\UMDF\VCommUsb.dll); IOCTL 0x22200C/0x222010/0x222014 sobre WinUSB; implementa el protocolo de enlace (paquetes 0x40/0x41/0x43, troceo en 251 B, checksum ~suma)"
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/AMD64/WUDFUpdate_01009.dll,C,Coinstalador redistribuible de Microsoft (WDF/WinUSB/UMDF 1.9) del paquete del driver
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/AMD64/WdfCoInstaller01009.dll,C,Coinstalador redistribuible de Microsoft (WDF/WinUSB/UMDF 1.9) del paquete del driver
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/AMD64/winusbcoinstaller2.dll,C,Coinstalador redistribuible de Microsoft (WDF/WinUSB/UMDF 1.9) del paquete del driver
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/x86/VCommUsb.dll,A,"Mismo driver UMDF en x86: más fácil de decompilar; misma lógica que el x64 (constantes 0x22200C, 0xFB, 0x1F60)"
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/x86/WUDFUpdate_01009.dll,C,Coinstalador redistribuible de Microsoft (WDF/WinUSB/UMDF 1.9) del paquete del driver
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/x86/WdfCoInstaller01009.dll,C,Coinstalador redistribuible de Microsoft (WDF/WinUSB/UMDF 1.9) del paquete del driver
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/x86/winusbcoinstaller2.dll,C,Coinstalador redistribuible de Microsoft (WDF/WinUSB/UMDF 1.9) del paquete del driver
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/win2k/DPInst.exe,C,DPInst de Microsoft (instalador de paquetes de drivers)
+AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/x86/DPInst.exe,C,DPInst de Microsoft (instalador de paquetes de drivers)

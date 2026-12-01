@@ -1,0 +1,23 @@
+# Propietario y pesado: nunca en git
+Diagbox_9.091/
+re_work/
+*.rar
+*.vmdk
+*.ntfs
+*.gpr
+*.rep/
+
+# Generado (se regenera con: python3 -I tools/progress.py)
+progress.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Rust
+app/target/
+
+# Repositorio público: datos convertidos desde PSA y capturas en bruto (llevan el VIN)
+db/local/
+captures/raw/

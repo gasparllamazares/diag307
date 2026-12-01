@@ -1,0 +1,1226 @@
+ruta,nivel,notas
+APP/ddc/bin/AgentInstallApp.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/AgentInstallServiceRunner.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/DCCPluginExportu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DCCRunPluginServiceEx.exe,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCAwmmiGUIInterfaceu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCBusinessPlugin.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCCommonBusinessFoundationu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCCoreFoundationu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCDaoFoundationu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCFsmFoundationu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCHardwarePlugin.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCInfoPDSInterfaceu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCMccWSClientu.dll,B,cliente del servicio web del MCC; documenta su API
+APP/ddc/bin/DDCMessagesPlugin.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCNetworkFoundationu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCPointServicePlugin.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCPortfolioManager.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/DDCReppsPlugin.dll,C,lee versiones de PP2000/Lexia (Applic.ini) para informes
+APP/ddc/bin/DDCSendDIVD.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/DDCSoapClientPPOInterfaceu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCTraceMgtInterfaceu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCTraceMgtPlugin.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCVciAccessInterfaceu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCWebHTTPInterfaceu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCWebServicesClientu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCWinInterfaceu.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DDCWinPlugin.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccActiaMPMViewer.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmCountrySelector.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmDiagBoxAuthorize.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmDisplayConnectivity.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmDocumentEngine.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmGuiEngine.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmOudAppAvailability.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmRunner.exe,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmTraceEngine.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccFsmWaitPopup.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DccLogCleaner.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/DccPidManagerEngine.dll,C,"plugin/fundación del subsistema DDC (servicios PSA, informes, GUI)"
+APP/ddc/bin/DdcAppCleaner.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/DdcECUReader.exe,B,lee datos de centralitas vía MCC para subirlos a PSA; ejemplo de cliente MCC
+APP/ddc/bin/DdcFirewall.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/DdcSingleSignOnBHOu.dll,C,autenticación/enrolamiento PSA
+APP/ddc/bin/EmailDiag.exe,C,envío de informes por correo a PSA
+APP/ddc/bin/EmailDiagApp.exe,C,envío de informes por correo a PSA
+APP/ddc/bin/EmailDiagLauncher.exe,C,envío de informes por correo a PSA
+APP/ddc/bin/PSAEnrollmentCPPWrapper.dll,C,autenticación/enrolamiento PSA
+APP/ddc/bin/XMLGUI.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/Xalan-C_1_11.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/XalanMessages_1_11.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/certmgr.exe,C,biblioteca o utilidad de terceros
+APP/ddc/bin/curl.exe,C,biblioteca o utilidad de terceros
+APP/ddc/bin/iconv.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/libcrypto.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/libcurl.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/libeay32.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/libssh2.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/nircmd.exe,C,biblioteca o utilidad de terceros
+APP/ddc/bin/psaAgent.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psaDDCUpdater.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psaEnrollmentManager.exe,C,autenticación/enrolamiento PSA
+APP/ddc/bin/psaLance.exe,C,activa/desactiva el contexto DDC al arrancar/cerrar Diagbox (-start/-stop)
+APP/ddc/bin/psaRefreshPPO.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psaRefreshRedWire.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psaRepps.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psaSendEmailDiag.exe,C,envío de informes por correo a PSA
+APP/ddc/bin/psaSign.exe,C,firma/enrolamiento (.NET)
+APP/ddc/bin/psaSignApp.exe,C,firma/enrolamiento (.NET)
+APP/ddc/bin/psaSingleSignOnDaemon.exe,C,autenticación/enrolamiento PSA
+APP/ddc/bin/psaSingleSignOnManager.exe,C,autenticación/enrolamiento PSA
+APP/ddc/bin/psaSingleSignOnManager.exe.bak,C,autenticación/enrolamiento PSA
+APP/ddc/bin/psaStart.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psaSvpps.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psaWifiProperties2011.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/psarecwifi.exe,C,"servicio DDC: actualización, agente, conectividad o informes"
+APP/ddc/bin/sqlite3.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/ssleay32.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/stdsoap2.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/xerces-c_3_1.dll,C,biblioteca o utilidad de terceros
+APP/ddc/bin/zlib1.dll,C,biblioteca o utilidad de terceros
+APP/ddc/opt/apache/bin/apr_crypto_openssl-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/apr_dbd_mysql-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/apr_dbd_odbc-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/apr_dbd_sqlite3-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/apr_ldap-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/httpd_ddc.exe,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/libapr-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/libapriconv-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/libaprutil-1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/libeay32.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/libhttpd.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/libxml2.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/lua51.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/pcre.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/ssleay32.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/bin/zlib1.dll,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_SharedMem.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_dicoActiaInterface.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_files.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_infoPds.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_interface.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_messages.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_proxy.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/ddc/mod_ddc_sso.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_access_compat.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_actions.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_alias.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_allowmethods.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_asis.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_auth_basic.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_auth_digest.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_auth_form.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authn_anon.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authn_core.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authn_dbd.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authn_dbm.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authn_file.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authn_socache.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authnz_fcgi.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authnz_ldap.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authz_core.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authz_dbd.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authz_dbm.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authz_groupfile.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authz_host.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authz_owner.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_authz_user.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_autoindex.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_buffer.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_cache.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_cache_disk.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_cache_socache.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_cern_meta.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_cgi.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_charset_lite.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_data.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_dav.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_dav_fs.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_dav_lock.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_dbd.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_deflate.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_dir.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_dumpio.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_env.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_expires.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_ext_filter.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_file_cache.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_filter.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_headers.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_heartbeat.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_heartmonitor.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_ident.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_imagemap.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_include.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_info.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_isapi.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_lbmethod_bybusyness.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_lbmethod_byrequests.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_lbmethod_bytraffic.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_lbmethod_heartbeat.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_ldap.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_log_config.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_log_debug.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_log_forensic.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_logio.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_lua.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_macro.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_mime.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_mime_magic.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_negotiation.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_ajp.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_balancer.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_connect.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_express.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_fcgi.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_ftp.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_html.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_http.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_scgi.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_proxy_wstunnel.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_ratelimit.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_reflector.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_remoteip.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_reqtimeout.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_request.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_rewrite.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_sed.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_session.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_session_cookie.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_session_crypto.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_session_dbd.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_setenvif.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_slotmem_plain.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_slotmem_shm.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_socache_dbm.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_socache_memcache.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_socache_shmcb.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_speling.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_ssl.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_status.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_substitute.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_unique_id.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_userdir.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_usertrack.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_version.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_vhost_alias.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_watchdog.so,C,Apache del portal web local DDC
+APP/ddc/opt/apache/modules/mod_xml2enc.so,C,Apache del portal web local DDC
+APP/ddc/opt/php/ext/php_curl.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/ext/php_gd2.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/glib-2.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/gmodule-2.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/icudt49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/icuin49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/icuio49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/icule49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/iculx49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/icutest49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/icutu49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/icuuc49.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/libeay32.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/libenchant_ispell.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/libenchant_myspell.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/php5apache2_2.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/php5apache2_2_filter.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/php5apache2_4.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/php5ts.dll,C,PHP del portal web local DDC
+APP/ddc/opt/php/ssleay32.dll,C,PHP del portal web local DDC
+APP/ddc/opt/tftpd32/tftpd32.exe,C,utilidad de red de terceros
+AWRoot/TurboDiag.bak.exe,C,"herramienta de licencia de terceros (TurboDiag HWIDTool, .NET); no se analiza"
+AWRoot/bin/common/AWMMIStub_vc80.dll,C,puente MMI/WebSocket hacia la UI
+AWRoot/bin/common/AWRCli.dll,B,cliente del contexto compartido (sesión)
+AWRoot/bin/common/CommCAL.dll,A,capa entre CommVEH32 y los drivers de AWRoot/drv (GestComm/PCMToJ2534)
+AWRoot/bin/common/CommVEH32.dll,A,capa de comunicación con el vehículo: carga CalNNN.dll y CommCAL
+AWRoot/bin/common/DBInterface.dll,B,acceso SQL a Firebird usado por PortailPSA/GuiPSA/Xpert (PORTAL.FDB)
+AWRoot/bin/common/DBXFormattingAPI.dll,B,API de formateo (FunctionCall/GetFunctionIDList); sin confirmar
+AWRoot/bin/common/DDCSInterface.dll,C,interfaz con servicios DDC
+AWRoot/bin/common/DDCServices.dll,C,"servicios DDC (red, PSA)"
+AWRoot/bin/common/DTCDataLib_vc80.dll,A,modelo de datos de averías (XML)
+AWRoot/bin/common/DataCrypt_vc80.dll,B,cifrado XML-Enc AES-256 de trazas y config; clave necesaria para leer trazas
+AWRoot/bin/common/DicoInterface.dll,B,interfaz de diccionarios .DU8
+AWRoot/bin/common/DicoSys.dll,B,diccionarios .DU8 (textos de etiquetas @P)
+AWRoot/bin/common/DicoSys.dll.BAK,C,copia de seguridad antigua de DicoSys
+AWRoot/bin/common/ECUActuatorCommunicationLib_vc80.dll,A,modelo de datos de pruebas de actuadores
+AWRoot/bin/common/ECUDataWriteContextLibU_vc80.dll,A,modelo de datos de escritura/telecodificación (Unicode)
+AWRoot/bin/common/ECUDataWriteContextLib_vc80.dll,A,modelo de datos de escritura/telecodificación
+AWRoot/bin/common/EcuVariantReco.dll,A,reconocimiento de variante de centralita (UseRecoDLL=1)
+AWRoot/bin/common/FileManager.dll,C,gestión de actualizaciones (UPDATE_EVOL)
+AWRoot/bin/common/InfoPDS.dll,C,perfil/derechos del puesto (licencia)
+AWRoot/bin/common/InfoPdsLibU_vc80.dll,C,modelo XML de perfil del puesto (licencia)
+AWRoot/bin/common/MCCClientInterface.dll,A,API cliente del MCC (_COM_CalcOpen/_COM_CalcExecFunc)
+AWRoot/bin/common/SM32.dll,B,carga de diccionarios (PATH_SM en ap.ini)
+AWRoot/bin/common/SharedContextLibU_vc80.dll,B,contexto compartido de sesión (Unicode)
+AWRoot/bin/common/SharedContextLib_vc80.dll,B,contexto compartido de sesión
+AWRoot/bin/common/SimVehicle.dll,B,simulador de tramas por PassThru J2534 (CAN/LIN/KWP); sin confirmar
+AWRoot/bin/common/SoapClientPpo.dll,C,cliente SOAP PPO (servicios PSA)
+AWRoot/bin/common/SoapServerPPO.dll,C,servidor SOAP PPO (servicios PSA)
+AWRoot/bin/common/TelediagServer.dll,C,telediagnóstico remoto
+AWRoot/bin/common/TelediagServicesClient.dll,C,telediagnóstico remoto
+AWRoot/bin/common/UTF8Converter.dll,C,conversión de texto
+AWRoot/bin/common/UlpConv.dll,C,conversión de ficheros ULP de flasheo (fuera de alcance)
+AWRoot/bin/common/VCIManager_vc80.dll,B,"detección y gestión de VCI (lista, apertura, emparejado)"
+AWRoot/bin/common/actbd32fb.dll,B,envoltorio de acceso a Firebird (GPC/DSD.FDB)
+AWRoot/bin/common/actbd32fbvc.dll,B,envoltorio de acceso a Firebird usado por CommVEH32/CommCAL
+AWRoot/bin/common/actbd32fbvcc.dll,B,envoltorio de acceso a Firebird (variante); sin confirmar
+AWRoot/bin/common/log4comm.dll,B,registro de la capa de comunicación
+AWRoot/bin/common/mcc/ATProcessor_vc80.dll,A,secuencias de pruebas de actuadores (TAM)
+AWRoot/bin/common/mcc/AWECUFrames_vc80.dll,B,traza de tramas de centralita (TraceDLLName en COMMVEH.INI)
+AWRoot/bin/common/mcc/AWFIClient.dll,B,IPC intérprete<->MCC (puerto 55300); fontanería del camino
+AWRoot/bin/common/mcc/AWMMIStub_vc80.dll,C,puente MMI/WebSocket hacia la UI
+AWRoot/bin/common/mcc/AWRCli.dll,B,cliente del contexto compartido (sesión)
+AWRoot/bin/common/mcc/DTC32_vc80.dll,A,decodificación de averías
+AWRoot/bin/common/mcc/DTCDataLibU_vc80.dll,A,modelo de datos de averías (XML)
+AWRoot/bin/common/mcc/DTCProcessor_vc80.dll,A,procesado de averías (DTC) en el MCC
+AWRoot/bin/common/mcc/ECUCommTrace_vc80.dll,B,traza de comunicación con centralitas
+AWRoot/bin/common/mcc/FncCom_vc80.dll,A,"funciones de comunicación del MCC (sesión, ejecución de funciones Cal)"
+AWRoot/bin/common/mcc/FncMPM_vc80.dll,A,lectura de parámetros/medidas (MPM) del MCC
+AWRoot/bin/common/mcc/GUI_DescrLibU_vc80.dll,B,descripción de pantallas de diagnóstico (modelo XML)
+AWRoot/bin/common/mcc/ListenerClientInterface.dll,B,notificaciones del MCC a clientes
+AWRoot/bin/common/mcc/MCCTraceLib_vc80.dll,B,traza del MCC
+AWRoot/bin/common/mcc/MCComm.exe,A,servidor de comunicación MCC: recibe llamadas a funciones de centralita y usa CommVEH32
+AWRoot/bin/common/mcc/MMIClient.dll,B,cliente MMI del MCC (pantallas)
+AWRoot/bin/common/mcc/Stream_vc80.dll,B,utilidad de flujos usada por FncCom; sin confirmar
+AWRoot/bin/common/rcmd/AWRCmd.exe,B,control del servidor de contexto (-ping/-stop)
+AWRoot/bin/common/rsvr/AWRSrv.exe,B,servidor del contexto compartido de sesión
+AWRoot/bin/common/rsvr/AWRXMLBackEndU_vc80.dll,B,almacenamiento XML del contexto compartido
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Bin/sqlite3.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/AccessibleMarshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/D3DCompiler_43.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/IA2Marshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-console-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-datetime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-debug-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-errorhandling-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-file-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-file-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-file-l2-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-handle-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-interlocked-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-libraryloader-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-localization-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-memory-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-namedpipe-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-processenvironment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-processthreads-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-processthreads-l1-1-1.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-profile-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-rtlsupport-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-synch-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-synch-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-sysinfo-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-timezone-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-core-util-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-conio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-convert-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-environment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-filesystem-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-locale-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-math-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-multibyte-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-private-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-process-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-runtime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-stdio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-time-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/api-ms-win-crt-utility-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/breakpadinjector.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/crashreporter.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/d3dcompiler_47.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/diagnostic.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/freebl3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/gmp-clearkey/0.1/clearkey.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/lgpllibs.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/libEGL.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/libGLESv2.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/maintenanceservice.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/maintenanceservice_installer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/minidump-analyzer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/mozavcodec.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/mozavutil.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/mozglue.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/msvcp140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/nss3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/nssckbi.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/nssdbm3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/plugin-container.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/plugin-hang-ui.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/qipcap.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/softokn3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/ucrtbase.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/uninstall/helper.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/updater.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/vcruntime140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/wow_helper.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox/xul.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/AccessibleMarshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/IA2Marshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-console-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-datetime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-debug-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-errorhandling-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-file-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-file-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-file-l2-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-handle-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-interlocked-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-libraryloader-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-localization-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-memory-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-namedpipe-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-processenvironment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-processthreads-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-processthreads-l1-1-1.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-profile-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-rtlsupport-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-synch-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-synch-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-sysinfo-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-timezone-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-core-util-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-conio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-convert-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-environment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-filesystem-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-locale-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-math-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-multibyte-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-private-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-process-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-runtime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-stdio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-time-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/api-ms-win-crt-utility-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/crashreporter.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/d3dcompiler_47.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/diagnostic.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/freebl3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/gmp-clearkey/0.1/clearkey.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/lgpllibs.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/libEGL.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/libGLESv2.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/maintenanceservice.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/maintenanceservice_installer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/minidump-analyzer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/mozavcodec.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/mozavutil.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/mozglue.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/msvcp140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/nss3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/nssckbi.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/nssdbm3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/plugin-container.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/plugin-hang-ui.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/qipcap64.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/softokn3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/ucrtbase.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/uninstall/helper.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/updater.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/vcruntime140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/App/Firefox64/xul.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/Data/Diagbox/gmp-gmpopenh264/1.5.3/gmpopenh264.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/Data/Diagbox-Debug/gmp-gmpopenh264/1.5.3/gmpopenh264.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/Data/Diagbox-Ranorex/gmp-gmpopenh264/1.5.3/gmpopenh264.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0/FirefoxPortable.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Bin/sqlite3.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/AccessibleMarshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/D3DCompiler_43.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/IA2Marshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-console-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-datetime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-debug-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-errorhandling-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-file-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-file-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-file-l2-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-handle-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-interlocked-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-libraryloader-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-localization-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-memory-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-namedpipe-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-processenvironment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-processthreads-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-processthreads-l1-1-1.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-profile-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-rtlsupport-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-synch-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-synch-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-sysinfo-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-timezone-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-core-util-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-conio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-convert-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-environment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-filesystem-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-locale-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-math-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-multibyte-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-private-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-process-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-runtime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-stdio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-time-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/api-ms-win-crt-utility-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/breakpadinjector.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/crashreporter.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/d3dcompiler_47.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/diagnostic.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/freebl3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/gmp-clearkey/0.1/clearkey.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/lgpllibs.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/libEGL.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/libGLESv2.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/maintenanceservice.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/maintenanceservice_installer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/minidump-analyzer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/mozavcodec.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/mozavutil.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/mozglue.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/msvcp140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/nss3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/nssckbi.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/nssdbm3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/plugin-container.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/plugin-hang-ui.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/qipcap.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/softokn3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/ucrtbase.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/uninstall/helper.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/updater.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/vcruntime140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/wow_helper.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox/xul.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/AccessibleMarshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/IA2Marshal.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-console-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-datetime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-debug-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-errorhandling-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-file-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-file-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-file-l2-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-handle-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-interlocked-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-libraryloader-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-localization-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-memory-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-namedpipe-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-processenvironment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-processthreads-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-processthreads-l1-1-1.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-profile-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-rtlsupport-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-synch-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-synch-l1-2-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-sysinfo-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-timezone-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-core-util-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-conio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-convert-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-environment-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-filesystem-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-heap-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-locale-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-math-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-multibyte-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-private-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-process-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-runtime-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-stdio-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-string-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-time-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/api-ms-win-crt-utility-l1-1-0.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/crashreporter.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/d3dcompiler_47.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/diagnostic.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/freebl3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/gmp-clearkey/0.1/clearkey.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/lgpllibs.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/libEGL.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/libGLESv2.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/maintenanceservice.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/maintenanceservice_installer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/minidump-analyzer.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/mozavcodec.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/mozavutil.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/mozglue.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/msvcp140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/nss3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/nssckbi.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/nssdbm3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/plugin-container.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/plugin-hang-ui.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/qipcap64.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/softokn3.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/ucrtbase.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/uninstall/helper.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/updater.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/vcruntime140.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/App/Firefox64/xul.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/Data/Diagbox/gmp-gmpopenh264/1.5.3/gmpopenh264.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/Data/Diagbox/gmp-gmpopenh264/1.6/gmpopenh264.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/Data/Diagbox/gmp-widevinecdm/1.4.8.903/widevinecdm.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/Data/Diagbox-Debug/gmp-gmpopenh264/1.5.3/gmpopenh264.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/Data/Diagbox-Ranorex/gmp-gmpopenh264/1.5.3/gmpopenh264.dll,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/guimmi/browser/FirefoxPortableESR_52_2_0.original/FirefoxPortable.exe,C,Firefox Portable ESR 52 (navegador de la GUI HTML5)
+AWRoot/bin/launcher/DicoUpdater.dll,C,actualización de diccionarios
+AWRoot/bin/launcher/LctPOLUX.exe,B,"lanzador de Diagbox: lee ap.ini, arranca Firebird/AWRSrv/MCComm y AWFInterpreter; no lanza PP2000"
+AWRoot/bin/launcher/Qt5Core.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/Qt5Gui.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/Qt5Widgets.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/icudt52.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/icuin52.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/icuuc44.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/icuuc52.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/libgcc_s_dw2-1.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/libstdc++-6.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/libwinpthread-1.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/launcher/platforms/qwindows.dll,C,runtime Qt5/ICU/MinGW del lanzador
+AWRoot/bin/lib/7z.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/LtXmlLib5AU_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/LtXmlLib5A_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoCrypto.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoFoundation.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoJSON.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoNet.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoNetSSL.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoOSP.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoUtil.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoXML.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/PocoZip.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/ScriptDecode.dll,B,scripts de flasheo (FBL) con LevelOneKeyArith; flasheo fuera de alcance; sin confirmar
+AWRoot/bin/lib/firebird250/fbclient.dll,C,cliente Firebird 2.5 (runtime; necesario para leer .FDB)
+AWRoot/bin/lib/firebird250/gbak.exe,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/ib_util.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/icudt30.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/icuin30.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/icuuc30.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/intl/fbintl.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/msvcp80.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/msvcr80.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/udf/fbudf.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/udf/ib_udf.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/firebird250/udf/sql2TableFb_udf.dll,C,runtime Firebird 2.5
+AWRoot/bin/lib/iconv_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/icudt44.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/icuin44.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/icuio44.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/icule44.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/iculx44.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/icutu44.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/icuuc44.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libcrypto.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libeay32_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libexsltA.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libexslt_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libgcc_s_dw2-1.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libiconvA.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libssl.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libstdc++-6.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxml2A.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxml2_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxmlsec-opensslA.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxmlsec-openssl_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxmlsecA.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxmlsec_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxsltA.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/libxslt_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/log4cxx_AW.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/sCom.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/sConfig.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/sLog.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/sTools.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/ssleay32_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/stcapi_v9.dll,C,STCAPI: pedidos/descargas en línea de calibraciones (flasheo)
+AWRoot/bin/lib/tmpD386.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/unrar.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/vin2pin.dll,C,"cálculo de PIN desde VIN (inmovilizador, fuera de alcance)"
+AWRoot/bin/lib/zLib.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/zlib_vc80.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/bin/lib/zlibwapi.dll,C,"biblioteca de terceros o de soporte (XML, ICU, OpenSSL, Poco, log4cxx, compresión)"
+AWRoot/dtrd/comm/Cal10.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal101.dll,C,"módulo de centralita solo de otros vehículos (B5,B7,B75C,B8,B9,G25)…"
+AWRoot/dtrd/comm/Cal102.dll,A,módulo de centralita usado por el 307 CAN (T6): CPL_PLUIE_LUMINOSITE
+AWRoot/dtrd/comm/Cal103.dll,A,módulo de centralita usado por el 307 CAN (T6): CLIM_CLIM_REGULEE
+AWRoot/dtrd/comm/Cal104.dll,A,módulo de centralita usado por el 307 CAN (T6): AUTORADIO_AUTORADIO
+AWRoot/dtrd/comm/Cal105.dll,A,módulo de centralita usado por el 307 CAN (T6): CHANGEURCD_CHANGEUR_CD
+AWRoot/dtrd/comm/Cal106.dll,A,módulo de centralita usado por el 307 CAN (T6): ALARMES_ALARME
+AWRoot/dtrd/comm/Cal107.dll,A,módulo de centralita usado por el 307 CAN (T6): HDC_HDC
+AWRoot/dtrd/comm/Cal108.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_ME745
+AWRoot/dtrd/comm/Cal109.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_EDC16C3
+AWRoot/dtrd/comm/Cal11.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal110.dll,A,módulo de centralita usado por el 307 CAN (T6): AFFICHEUR_EMF_A
+AWRoot/dtrd/comm/Cal111.dll,A,módulo de centralita usado por el 307 CAN (T6): AFFICHEUR_EMF_C
+AWRoot/dtrd/comm/Cal112.dll,A,módulo de centralita usado por el 307 CAN (T6): AAS_AAS
+AWRoot/dtrd/comm/Cal113.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal114.dll,A,módulo de centralita usado por el 307 CAN (T6): DSG_DSG
+AWRoot/dtrd/comm/Cal115.dll,A,módulo de centralita usado por el 307 CAN (T6): ABRASR_ABS81
+AWRoot/dtrd/comm/Cal116.dll,A,módulo de centralita usado por el 307 CAN (T6): ABRASR_ESP81
+AWRoot/dtrd/comm/Cal117.dll,A,módulo de centralita usado por el 307 CAN (T6): AIRBAG_SAC_AUTOLIV
+AWRoot/dtrd/comm/Cal118.dll,A,módulo de centralita usado por el 307 CAN (T6): COMBINE_COMBINE
+AWRoot/dtrd/comm/Cal119.dll,A,módulo de centralita usado por el 307 CAN (T6): KML_KML
+AWRoot/dtrd/comm/Cal12.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal120.dll,A,módulo de centralita usado por el 307 CAN (T6): PADDITIVATION_PADDGO
+AWRoot/dtrd/comm/Cal121.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,B5,B9)…"
+AWRoot/dtrd/comm/Cal122.dll,C,"módulo de centralita solo de otros vehículos (D2,X6)"
+AWRoot/dtrd/comm/Cal124.dll,C,"módulo de centralita solo de otros vehículos (B5,D2,T7,X6,X7)"
+AWRoot/dtrd/comm/Cal125.dll,C,módulo de centralita solo de otros vehículos (D2)
+AWRoot/dtrd/comm/Cal126.dll,C,módulo de centralita solo de otros vehículos (D2)
+AWRoot/dtrd/comm/Cal127.dll,C,"módulo de centralita solo de otros vehículos (D2,X6,X7,Z9)"
+AWRoot/dtrd/comm/Cal128.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_HDI_SID803
+AWRoot/dtrd/comm/Cal129.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_MM6LPB
+AWRoot/dtrd/comm/Cal13.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal130.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_DCM34
+AWRoot/dtrd/comm/Cal131.dll,C,"módulo de centralita solo de otros vehículos (D2,VCAN,X6,X7,Z9)"
+AWRoot/dtrd/comm/Cal132.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_MM6KP
+AWRoot/dtrd/comm/Cal133.dll,C,"módulo de centralita solo de otros vehículos (D2,X6)"
+AWRoot/dtrd/comm/Cal134.dll,C,"módulo de centralita solo de otros vehículos (D2,X6)"
+AWRoot/dtrd/comm/Cal136.dll,C,"módulo de centralita solo de otros vehículos (B78,D2,G9,K0,T9,VCAN)…"
+AWRoot/dtrd/comm/Cal137.dll,A,módulo de centralita usado por el 307 CAN (T6): PORTEC_EDPC
+AWRoot/dtrd/comm/Cal138.dll,A,módulo de centralita usado por el 307 CAN (T6): PORTEP_EDPP
+AWRoot/dtrd/comm/Cal139.dll,A,módulo de centralita usado por el 307 CAN (T6): ADDITIVATION_ADDGO3
+AWRoot/dtrd/comm/Cal14.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal140.dll,A,módulo de centralita usado por el 307 CAN (T6): DIRECTN_GEP
+AWRoot/dtrd/comm/Cal141.dll,C,"módulo de centralita solo de otros vehículos (B5,D2)"
+AWRoot/dtrd/comm/Cal142.dll,C,"módulo de centralita solo de otros vehículos (D2,Z9)"
+AWRoot/dtrd/comm/Cal143.dll,C,"módulo de centralita solo de otros vehículos (D2,T3)"
+AWRoot/dtrd/comm/Cal145.dll,C,"módulo de centralita solo de otros vehículos (D2,T3)"
+AWRoot/dtrd/comm/Cal146.dll,C,módulo de centralita solo de otros vehículos (D2)
+AWRoot/dtrd/comm/Cal147.dll,A,módulo de centralita usado por el 307 CAN (T6): CORPROD_PROJECTEURD
+AWRoot/dtrd/comm/Cal148.dll,A,módulo de centralita usado por el 307 CAN (T6): CORPROG_PROJECTEURG
+AWRoot/dtrd/comm/Cal149.dll,C,módulo de centralita solo de otros vehículos (D2)
+AWRoot/dtrd/comm/Cal15.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal150.dll,C,módulo de centralita solo de otros vehículos (D2)
+AWRoot/dtrd/comm/Cal152.dll,A,módulo de centralita usado por el 307 CAN (T6): TOUV_TOUV
+AWRoot/dtrd/comm/Cal153.dll,C,"módulo de centralita solo de otros vehículos (B5,B7,B78,B8,D2,G95)…"
+AWRoot/dtrd/comm/Cal154.dll,C,"módulo de centralita solo de otros vehículos (D2,T7,X6)"
+AWRoot/dtrd/comm/Cal155.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,B5,B9)…"
+AWRoot/dtrd/comm/Cal156.dll,A,módulo de centralita usado por el 307 CAN (T6): RHF_RHF
+AWRoot/dtrd/comm/Cal157.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,LA,M69)"
+AWRoot/dtrd/comm/Cal158.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,LA)"
+AWRoot/dtrd/comm/Cal159.dll,A,módulo de centralita usado por el 307 CAN (T6): BOITEVIT_BVA_AL4
+AWRoot/dtrd/comm/Cal16.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal160.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A7,A9)"
+AWRoot/dtrd/comm/Cal161.dll,C,módulo de centralita solo de otros vehículos (A7)
+AWRoot/dtrd/comm/Cal162.dll,C,"módulo de centralita solo de otros vehículos (A55,A55P,A58,A7,A9,E3)"
+AWRoot/dtrd/comm/Cal163.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal164.dll,C,"módulo de centralita solo de otros vehículos (A55,A58,A7,B5,T7,T84)"
+AWRoot/dtrd/comm/Cal165.dll,C,"módulo de centralita solo de otros vehículos (A58,A7,B5,T7,T84)"
+AWRoot/dtrd/comm/Cal166.dll,C,"módulo de centralita solo de otros vehículos (A51,A7)"
+AWRoot/dtrd/comm/Cal167.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,B5,B9)…"
+AWRoot/dtrd/comm/Cal168.dll,A,módulo de centralita usado por el 307 CAN (T6): KML_BOITIER_NOMADE
+AWRoot/dtrd/comm/Cal169.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,T7,T84)…"
+AWRoot/dtrd/comm/Cal17.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal170.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_MM6LPC
+AWRoot/dtrd/comm/Cal171.dll,C,módulo de centralita solo de otros vehículos (A7)
+AWRoot/dtrd/comm/Cal172.dll,C,módulo de centralita solo de otros vehículos (A7)
+AWRoot/dtrd/comm/Cal173.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_HDI_SID803A
+AWRoot/dtrd/comm/Cal174.dll,A,módulo de centralita usado por el 307 CAN (T6): ECOLE_MAE
+AWRoot/dtrd/comm/Cal175.dll,A,módulo de centralita usado por el 307 CAN (T6): ABRASR_ABS8_BOSCH
+AWRoot/dtrd/comm/Cal176.dll,A,módulo de centralita usado por el 307 CAN (T6): TELEMAT_BOITIER_TELEMATIQUE
+AWRoot/dtrd/comm/Cal177.dll,A,módulo de centralita usado por el 307 CAN (T6): ABRASR_ESP8_BOSCH
+AWRoot/dtrd/comm/Cal178.dll,C,"módulo de centralita solo de otros vehículos (A9,B5,B7,B75C,B78,B8)…"
+AWRoot/dtrd/comm/Cal179.dll,C,módulo de centralita solo de otros vehículos (B5)
+AWRoot/dtrd/comm/Cal18.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal180.dll,C,módulo de centralita solo de otros vehículos (B5)
+AWRoot/dtrd/comm/Cal181.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A9,B5,B7)…"
+AWRoot/dtrd/comm/Cal182.dll,C,"módulo de centralita solo de otros vehículos (B5,X6,X7)"
+AWRoot/dtrd/comm/Cal183.dll,C,"módulo de centralita solo de otros vehículos (B5,X7)"
+AWRoot/dtrd/comm/Cal184.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_MM6LP
+AWRoot/dtrd/comm/Cal185.dll,C,módulo de centralita solo de otros vehículos (B5)
+AWRoot/dtrd/comm/Cal186.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_ME749
+AWRoot/dtrd/comm/Cal187.dll,C,módulo de centralita solo de otros vehículos (D2)
+AWRoot/dtrd/comm/Cal188.dll,C,"módulo de centralita solo de otros vehículos (B5,B7,T7,X6,X7)"
+AWRoot/dtrd/comm/Cal19.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal192.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58)"
+AWRoot/dtrd/comm/Cal193.dll,A,módulo de centralita usado por el 307 CAN (T6): BSM_BSM
+AWRoot/dtrd/comm/Cal194.dll,A,módulo de centralita usado por el 307 CAN (T6): BSR_BSR
+AWRoot/dtrd/comm/Cal195.dll,C,"módulo de centralita solo de otros vehículos (A51,A58,A88C,B7,C84C,G95)…"
+AWRoot/dtrd/comm/Cal196.dll,C,módulo de centralita solo de otros vehículos (T84)
+AWRoot/dtrd/comm/Cal197.dll,C,módulo de centralita solo de otros vehículos (T84)
+AWRoot/dtrd/comm/Cal198.dll,C,módulo de centralita solo de otros vehículos (T84)
+AWRoot/dtrd/comm/Cal199.dll,C,"módulo de centralita solo de otros vehículos (A88,A9,B75C,B9,C84C,E3)…"
+AWRoot/dtrd/comm/Cal2.dll,B,BSI genérico (K-line); posible uso en la detección del vehículo; sin confirmar
+AWRoot/dtrd/comm/Cal20.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal200.dll,C,"módulo de centralita solo de otros vehículos (B5,B7,B75C,B8,G95,T84)…"
+AWRoot/dtrd/comm/Cal201.dll,C,"módulo de centralita solo de otros vehículos (T7,T84)"
+AWRoot/dtrd/comm/Cal202.dll,C,"módulo de centralita solo de otros vehículos (B7,B75C,B78,B8,C84C,P8)…"
+AWRoot/dtrd/comm/Cal203.dll,C,"módulo de centralita solo de otros vehículos (T7,T84,X7)"
+AWRoot/dtrd/comm/Cal204.dll,C,"módulo de centralita solo de otros vehículos (T7,T84,X7)"
+AWRoot/dtrd/comm/Cal205.dll,C,módulo de centralita solo de otros vehículos (T84)
+AWRoot/dtrd/comm/Cal206.dll,C,"módulo de centralita solo de otros vehículos (B5,B6,B7,B75C,B8,D2)…"
+AWRoot/dtrd/comm/Cal207.dll,C,"módulo de centralita solo de otros vehículos (B9,G9)"
+AWRoot/dtrd/comm/Cal209.dll,C,"módulo de centralita solo de otros vehículos (B5,G9)"
+AWRoot/dtrd/comm/Cal21.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal210.dll,C,módulo de centralita solo de otros vehículos (B5)
+AWRoot/dtrd/comm/Cal211.dll,C,módulo de centralita solo de otros vehículos (B5)
+AWRoot/dtrd/comm/Cal212.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_EDC15C2
+AWRoot/dtrd/comm/Cal213.dll,C,módulo de centralita solo de otros vehículos (T7)
+AWRoot/dtrd/comm/Cal214.dll,C,"módulo de centralita solo de otros vehículos (B5,D2,G9,T7,T84,VCAN)…"
+AWRoot/dtrd/comm/Cal216.dll,A,módulo de centralita usado por el 307 CAN (T6): BMF_BSI
+AWRoot/dtrd/comm/Cal217.dll,C,módulo de centralita solo de otros vehículos (T7)
+AWRoot/dtrd/comm/Cal218.dll,A,módulo de centralita usado por el 307 CAN (T6): TOITESC_BTE
+AWRoot/dtrd/comm/Cal219.dll,C,"módulo de centralita solo de otros vehículos (T7,X6)"
+AWRoot/dtrd/comm/Cal22.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal220.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal221.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal222.dll,C,"módulo de centralita solo de otros vehículos (D2,X6)"
+AWRoot/dtrd/comm/Cal223.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal224.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal225.dll,C,"módulo de centralita solo de otros vehículos (T7,X6)"
+AWRoot/dtrd/comm/Cal226.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal227.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal228.dll,C,"módulo de centralita solo de otros vehículos (X6,X7)"
+AWRoot/dtrd/comm/Cal229.dll,C,"módulo de centralita solo de otros vehículos (G9,X6)"
+AWRoot/dtrd/comm/Cal23.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal230.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal231.dll,C,"módulo de centralita solo de otros vehículos (W2,X7)"
+AWRoot/dtrd/comm/Cal232.dll,C,módulo de centralita solo de otros vehículos (X7)
+AWRoot/dtrd/comm/Cal233.dll,C,"módulo de centralita solo de otros vehículos (X7,Z9)"
+AWRoot/dtrd/comm/Cal235.dll,C,módulo de centralita solo de otros vehículos (Z9)
+AWRoot/dtrd/comm/Cal236.dll,C,módulo de centralita solo de otros vehículos (Z9)
+AWRoot/dtrd/comm/Cal237.dll,C,módulo de centralita solo de otros vehículos (Z9)
+AWRoot/dtrd/comm/Cal238.dll,C,módulo de centralita solo de otros vehículos (G9)
+AWRoot/dtrd/comm/Cal239.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal24.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal240.dll,C,módulo de centralita solo de otros vehículos (X6)
+AWRoot/dtrd/comm/Cal241.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal242.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal243.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal244.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal245.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal246.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal247.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal248.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal249.dll,C,módulo de centralita solo de otros vehículos (VCAN)
+AWRoot/dtrd/comm/Cal25.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal253.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal254.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal255.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal256.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal257.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal258.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal259.dll,C,"módulo de centralita solo de otros vehículos (X250,X250FL)"
+AWRoot/dtrd/comm/Cal26.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal260.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal261.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal262.dll,C,"módulo de centralita solo de otros vehículos (X250,X250FL)"
+AWRoot/dtrd/comm/Cal263.dll,C,"módulo de centralita solo de otros vehículos (X250,X250FL)"
+AWRoot/dtrd/comm/Cal264.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal265.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal266.dll,C,"módulo de centralita solo de otros vehículos (X250,X250FL)"
+AWRoot/dtrd/comm/Cal267.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal268.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal269.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal27.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal270.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal271.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal272.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal273.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal274.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal275.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal277.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal278.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal279.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal280.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal281.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal282.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal283.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal284.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal285.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal286.dll,C,"módulo de centralita solo de otros vehículos (MCV,X250FL)"
+AWRoot/dtrd/comm/Cal287.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal288.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal289.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal290.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal291.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal292.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal293.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal294.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal295.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal296.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal297.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal298.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal299.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal3.dll,B,BSI genérico (CAN); posible uso en la detección del vehículo; sin confirmar
+AWRoot/dtrd/comm/Cal300.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal301.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal302.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal303.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal304.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal305.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal307.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal308.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal309.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal310.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal311.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal312.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal313.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal314.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal315.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal316.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal317.dll,A,módulo de centralita usado por el 307 CAN (T6): BOITEVIT_BVA_AM6
+AWRoot/dtrd/comm/Cal320.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal321.dll,C,"módulo de centralita solo de otros vehículos (X6,X7,Z9)"
+AWRoot/dtrd/comm/Cal322.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,B5,B9)…"
+AWRoot/dtrd/comm/Cal323.dll,C,"módulo de centralita solo de otros vehículos (B5,B7,B8,B9,T7,T84)"
+AWRoot/dtrd/comm/Cal324.dll,A,módulo de centralita usado por el 307 CAN (T6): MDS_BLVV
+AWRoot/dtrd/comm/Cal325.dll,C,"módulo de centralita solo de otros vehículos (D2,X6,X7)"
+AWRoot/dtrd/comm/Cal326.dll,C,"módulo de centralita solo de otros vehículos (A51,A7)"
+AWRoot/dtrd/comm/Cal327.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,T7)"
+AWRoot/dtrd/comm/Cal328.dll,C,"módulo de centralita solo de otros vehículos (A55,B5,T7,T84,X7)"
+AWRoot/dtrd/comm/Cal330.dll,C,"módulo de centralita solo de otros vehículos (A51,A7)"
+AWRoot/dtrd/comm/Cal331.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A9,LA)"
+AWRoot/dtrd/comm/Cal332.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal333.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal334.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal335.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal336.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal337.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal338.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,A9,B5)…"
+AWRoot/dtrd/comm/Cal339.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal340.dll,C,"módulo de centralita solo de otros vehículos (A55,B7,B8,T7,T84,X7)"
+AWRoot/dtrd/comm/Cal341.dll,C,"módulo de centralita solo de otros vehículos (B7,B8,W2)"
+AWRoot/dtrd/comm/Cal342.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,B5,B7,B8)…"
+AWRoot/dtrd/comm/Cal343.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B78,B8,G25)…"
+AWRoot/dtrd/comm/Cal344.dll,C,"módulo de centralita solo de otros vehículos (A55P,A9,B7,B75C,B78,B8)…"
+AWRoot/dtrd/comm/Cal345.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88,A88C,A9,B6,B7)…"
+AWRoot/dtrd/comm/Cal346.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,A9,B6,B7,B75C)…"
+AWRoot/dtrd/comm/Cal347.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B6,B7,B8,C84C)…"
+AWRoot/dtrd/comm/Cal348.dll,C,módulo de centralita solo de otros vehículos (B7)
+AWRoot/dtrd/comm/Cal349.dll,C,"módulo de centralita solo de otros vehículos (B7,B75C,B78,B8,G95,K0)…"
+AWRoot/dtrd/comm/Cal350.dll,C,"módulo de centralita solo de otros vehículos (B5,B7,B8,D2,G9,T7)…"
+AWRoot/dtrd/comm/Cal351.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,A9,B5)…"
+AWRoot/dtrd/comm/Cal352.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,A88,A9)…"
+AWRoot/dtrd/comm/Cal353.dll,C,"módulo de centralita solo de otros vehículos (A55,A9,B5,B7,B75C,B78)…"
+AWRoot/dtrd/comm/Cal354.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,A9,B5)…"
+AWRoot/dtrd/comm/Cal355.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal356.dll,C,"módulo de centralita solo de otros vehículos (B7,B75C,B8,G95,W2,X7RR)…"
+AWRoot/dtrd/comm/Cal357.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal358.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal359.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal360.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,A9,B6,B7,B75C)…"
+AWRoot/dtrd/comm/Cal361.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B8,G95,T9)…"
+AWRoot/dtrd/comm/Cal362.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal363.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal364.dll,C,"módulo de centralita solo de otros vehículos (B7,B75C,B8,K0,T9,W2)"
+AWRoot/dtrd/comm/Cal365.dll,C,"módulo de centralita solo de otros vehículos (A88,B6,B7,B75C,B8,K0)…"
+AWRoot/dtrd/comm/Cal366.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B8,T7)"
+AWRoot/dtrd/comm/Cal367.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88,A9,B6,B7,B78)…"
+AWRoot/dtrd/comm/Cal368.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B78,B8,G25)…"
+AWRoot/dtrd/comm/Cal369.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,A9,B6,B7,B75C)…"
+AWRoot/dtrd/comm/Cal370.dll,C,"módulo de centralita solo de otros vehículos (B7,B75C,B78,B8,G95,K0)…"
+AWRoot/dtrd/comm/Cal371.dll,C,"módulo de centralita solo de otros vehículos (W2,X7)"
+AWRoot/dtrd/comm/Cal372.dll,C,"módulo de centralita solo de otros vehículos (B5,LA,T7)"
+AWRoot/dtrd/comm/Cal373.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A55P,A58,A7,A88)…"
+AWRoot/dtrd/comm/Cal374.dll,C,"módulo de centralita solo de otros vehículos (B7,LA,T7)"
+AWRoot/dtrd/comm/Cal375.dll,C,"módulo de centralita solo de otros vehículos (LA,M69)"
+AWRoot/dtrd/comm/Cal376.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B78,B8,E3)…"
+AWRoot/dtrd/comm/Cal377.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal378.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A9,B5,B7)…"
+AWRoot/dtrd/comm/Cal379.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,A9,B6,B7,B75C)…"
+AWRoot/dtrd/comm/Cal380.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B78,B8,G25)…"
+AWRoot/dtrd/comm/Cal381.dll,C,"módulo de centralita solo de otros vehículos (W2,X7)"
+AWRoot/dtrd/comm/Cal382.dll,C,módulo de centralita solo de otros vehículos (X7)
+AWRoot/dtrd/comm/Cal383.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal384.dll,C,"módulo de centralita solo de otros vehículos (M59,T3)"
+AWRoot/dtrd/comm/Cal386.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal387.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal388.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal389.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B78,B8,CP4)…"
+AWRoot/dtrd/comm/Cal390.dll,C,"módulo de centralita solo de otros vehículos (B8,W2)"
+AWRoot/dtrd/comm/Cal391.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal392.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal393.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal394.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B8,G95,K0,K9)…"
+AWRoot/dtrd/comm/Cal395.dll,C,"módulo de centralita solo de otros vehículos (G95,W2)"
+AWRoot/dtrd/comm/Cal396.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal397.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal398.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal399.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal4.dll,C,módulo de centralita solo de otros vehículos (MMC)
+AWRoot/dtrd/comm/Cal400.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal401.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal402.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal403.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal404.dll,C,"módulo de centralita solo de otros vehículos (B8,G95,W2,X7RR,X8)"
+AWRoot/dtrd/comm/Cal405.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal406.dll,C,"módulo de centralita solo de otros vehículos (B75C,W2)"
+AWRoot/dtrd/comm/Cal407.dll,C,"módulo de centralita solo de otros vehículos (W2,X7)"
+AWRoot/dtrd/comm/Cal408.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal409.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal410.dll,C,"módulo de centralita solo de otros vehículos (B8,T84,W2)"
+AWRoot/dtrd/comm/Cal411.dll,C,"módulo de centralita solo de otros vehículos (B8,T84,W2)"
+AWRoot/dtrd/comm/Cal412.dll,C,"módulo de centralita solo de otros vehículos (B8,T84,W2)"
+AWRoot/dtrd/comm/Cal413.dll,C,"módulo de centralita solo de otros vehículos (B8,T84,W2)"
+AWRoot/dtrd/comm/Cal414.dll,C,"módulo de centralita solo de otros vehículos (B8,T84,W2)"
+AWRoot/dtrd/comm/Cal415.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal416.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal417.dll,C,"módulo de centralita solo de otros vehículos (B8,T84,W2)"
+AWRoot/dtrd/comm/Cal418.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal419.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal420.dll,C,"módulo de centralita solo de otros vehículos (X250,X250FL)"
+AWRoot/dtrd/comm/Cal421.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal422.dll,C,módulo de centralita solo de otros vehículos (B8)
+AWRoot/dtrd/comm/Cal423.dll,C,"módulo de centralita solo de otros vehículos (MCV,X250FL)"
+AWRoot/dtrd/comm/Cal424.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal425.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal426.dll,C,"módulo de centralita solo de otros vehículos (B78,B8)"
+AWRoot/dtrd/comm/Cal427.dll,C,"módulo de centralita solo de otros vehículos (A51,A58,A9,CP4,D34,E3)…"
+AWRoot/dtrd/comm/Cal428.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A55P,A58,A9,E3)"
+AWRoot/dtrd/comm/Cal429.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal430.dll,C,"módulo de centralita solo de otros vehículos (B8,G95,X74,X83)"
+AWRoot/dtrd/comm/Cal431.dll,C,módulo de centralita solo de otros vehículos (B8)
+AWRoot/dtrd/comm/Cal432.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal433.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A7,B5,B7)…"
+AWRoot/dtrd/comm/Cal434.dll,C,módulo de centralita solo de otros vehículos (A9)
+AWRoot/dtrd/comm/Cal435.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,E3,LA,M69,T7)"
+AWRoot/dtrd/comm/Cal436.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal437.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal438.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal439.dll,C,"módulo de centralita solo de otros vehículos (A9,B6)"
+AWRoot/dtrd/comm/Cal440.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal441.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal442.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal443.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal444.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal445.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal446.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal447.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88,A9,B6,B78,C84C)…"
+AWRoot/dtrd/comm/Cal448.dll,C,"módulo de centralita solo de otros vehículos (A88,A9,B6,B7,B78,B8)…"
+AWRoot/dtrd/comm/Cal449.dll,C,"módulo de centralita solo de otros vehículos (A55P,A9,B7,B78,E3,K0)…"
+AWRoot/dtrd/comm/Cal450.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal451.dll,C,módulo de centralita solo de otros vehículos (A9)
+AWRoot/dtrd/comm/Cal452.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal453.dll,C,"módulo de centralita solo de otros vehículos (A9,T9)"
+AWRoot/dtrd/comm/Cal454.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A88,A9,B6,E3)…"
+AWRoot/dtrd/comm/Cal455.dll,C,"módulo de centralita solo de otros vehículos (A9,LA)"
+AWRoot/dtrd/comm/Cal456.dll,C,"módulo de centralita solo de otros vehículos (A9,LA)"
+AWRoot/dtrd/comm/Cal457.dll,C,módulo de centralita solo de otros vehículos (B0)
+AWRoot/dtrd/comm/Cal458.dll,C,"módulo de centralita solo de otros vehículos (A9,B6,B7,B9,E3,K9)…"
+AWRoot/dtrd/comm/Cal459.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_ME745_EC5
+AWRoot/dtrd/comm/Cal460.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal461.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal462.dll,A,módulo de centralita usado por el 307 CAN (T6): INJ_EDC15C2
+AWRoot/dtrd/comm/Cal463.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal464.dll,C,"módulo de centralita solo de otros vehículos (T7,T84)"
+AWRoot/dtrd/comm/Cal465.dll,C,módulo de centralita solo de otros vehículos (M59)
+AWRoot/dtrd/comm/Cal466.dll,C,módulo de centralita solo de otros vehículos (M59)
+AWRoot/dtrd/comm/Cal467.dll,C,módulo de centralita solo de otros vehículos (B78)
+AWRoot/dtrd/comm/Cal468.dll,C,módulo de centralita solo de otros vehículos (B78)
+AWRoot/dtrd/comm/Cal469.dll,C,"módulo de centralita solo de otros vehículos (B75C,B78,C84C,G95,K0,P8)…"
+AWRoot/dtrd/comm/Cal470.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B6,B7,B78,C84C)…"
+AWRoot/dtrd/comm/Cal471.dll,C,"módulo de centralita solo de otros vehículos (B78,C84C,G95,P2JO,P8,R8)…"
+AWRoot/dtrd/comm/Cal472.dll,C,módulo de centralita solo de otros vehículos (B78)
+AWRoot/dtrd/comm/Cal473.dll,C,módulo de centralita solo de otros vehículos (B78)
+AWRoot/dtrd/comm/Cal474.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B6,B7,B75C,B78)…"
+AWRoot/dtrd/comm/Cal475.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A9,B7,B78,B8)…"
+AWRoot/dtrd/comm/Cal476.dll,C,"módulo de centralita solo de otros vehículos (A9,B7,B75C,B78,B8,G95)…"
+AWRoot/dtrd/comm/Cal477.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal478.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal479.dll,C,"módulo de centralita solo de otros vehículos (B78,C84C,K0,P8,R8,X74)…"
+AWRoot/dtrd/comm/Cal480.dll,C,"módulo de centralita solo de otros vehículos (B75C,B78,X74)"
+AWRoot/dtrd/comm/Cal481.dll,C,"módulo de centralita solo de otros vehículos (A88,B78,C84C,K9,P2,P2JO)…"
+AWRoot/dtrd/comm/Cal482.dll,C,"módulo de centralita solo de otros vehículos (B9,C84C,CP4,D34,K0,P2)…"
+AWRoot/dtrd/comm/Cal483.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal484.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal485.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal486.dll,C,"módulo de centralita solo de otros vehículos (A55,A55P,A88,A88C,A9,B6)…"
+AWRoot/dtrd/comm/Cal487.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal488.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A9,E3)"
+AWRoot/dtrd/comm/Cal489.dll,C,"módulo de centralita solo de otros vehículos (A9,LA)"
+AWRoot/dtrd/comm/Cal490.dll,C,"módulo de centralita solo de otros vehículos (B78,C84C,K9,P8,R8,T9)…"
+AWRoot/dtrd/comm/Cal491.dll,C,módulo de centralita solo de otros vehículos (B9)
+AWRoot/dtrd/comm/Cal492.dll,C,"módulo de centralita solo de otros vehículos (B75C,B78,C84C,P8,R8,X74)…"
+AWRoot/dtrd/comm/Cal493.dll,C,"módulo de centralita solo de otros vehículos (B7,B75C,G25,T9)"
+AWRoot/dtrd/comm/Cal494.dll,C,"módulo de centralita solo de otros vehículos (B78,T9)"
+AWRoot/dtrd/comm/Cal495.dll,C,"módulo de centralita solo de otros vehículos (B78,C84C,CP4,G95,P8,R8)…"
+AWRoot/dtrd/comm/Cal497.dll,C,"módulo de centralita solo de otros vehículos (B7,B78,B8,K0,P8,T84)…"
+AWRoot/dtrd/comm/Cal498.dll,C,módulo de centralita solo de otros vehículos (MMC)
+AWRoot/dtrd/comm/Cal499.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal5.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal500.dll,C,módulo de centralita solo de otros vehículos (X250M)
+AWRoot/dtrd/comm/Cal501.dll,C,"módulo de centralita solo de otros vehículos (E3,G95,T9)"
+AWRoot/dtrd/comm/Cal502.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88,A88C,B6,B75C,B78)…"
+AWRoot/dtrd/comm/Cal503.dll,C,"módulo de centralita solo de otros vehículos (CP4,P2JO,T9)"
+AWRoot/dtrd/comm/Cal504.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B6,C84C,K0,K9)…"
+AWRoot/dtrd/comm/Cal505.dll,C,"módulo de centralita solo de otros vehículos (A7,B7,B75C,B8,B9,G9)…"
+AWRoot/dtrd/comm/Cal506.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A9,B7,B75C,B78)…"
+AWRoot/dtrd/comm/Cal507.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A88,A9,B6)…"
+AWRoot/dtrd/comm/Cal508.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal509.dll,C,módulo de centralita solo de otros vehículos (X250)
+AWRoot/dtrd/comm/Cal510.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal511.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal512.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal513.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal514.dll,C,módulo de centralita solo de otros vehículos (D2)
+AWRoot/dtrd/comm/Cal515.dll,C,módulo de centralita solo de otros vehículos (T3)
+AWRoot/dtrd/comm/Cal516.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A58,A88,A9,B6)…"
+AWRoot/dtrd/comm/Cal517.dll,C,"módulo de centralita solo de otros vehículos (A88C,B7,B75C,B8,C84C,G95)…"
+AWRoot/dtrd/comm/Cal518.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A55P,A58,A88,A88C)…"
+AWRoot/dtrd/comm/Cal519.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal520.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal521.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal522.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal523.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal524.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal525.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal526.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal527.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal528.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal529.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal530.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal531.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal532.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal533.dll,C,"módulo de centralita solo de otros vehículos (A55,A88C,A9,B6,B7,B75C)…"
+AWRoot/dtrd/comm/Cal534.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal535.dll,C,módulo de centralita solo de otros vehículos (E3)
+AWRoot/dtrd/comm/Cal537.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal538.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal539.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal540.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal541.dll,C,"módulo de centralita solo de otros vehículos (B7,B75C,G95,W2,X7RR)"
+AWRoot/dtrd/comm/Cal542.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal543.dll,C,"módulo de centralita solo de otros vehículos (A55,A55P,A9,B9)"
+AWRoot/dtrd/comm/Cal544.dll,C,"módulo de centralita solo de otros vehículos (B75C,B8,C84C,G95,P8,W2)…"
+AWRoot/dtrd/comm/Cal545.dll,C,"módulo de centralita solo de otros vehículos (A55,A9,B7,B75C,B8,C84C)…"
+AWRoot/dtrd/comm/Cal546.dll,C,"módulo de centralita solo de otros vehículos (A9,G25,T9,TX9)"
+AWRoot/dtrd/comm/Cal547.dll,C,módulo de centralita solo de otros vehículos (B8)
+AWRoot/dtrd/comm/Cal548.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A55P,A88,A9,B6)…"
+AWRoot/dtrd/comm/Cal549.dll,C,módulo de centralita solo de otros vehículos (G25)
+AWRoot/dtrd/comm/Cal550.dll,C,módulo de centralita solo de otros vehículos (G25)
+AWRoot/dtrd/comm/Cal551.dll,C,módulo de centralita solo de otros vehículos (G25)
+AWRoot/dtrd/comm/Cal552.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal553.dll,C,"módulo de centralita solo de otros vehículos (A55,A9,B9,E3,K0)"
+AWRoot/dtrd/comm/Cal554.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A88,A88C,A9,B6)…"
+AWRoot/dtrd/comm/Cal555.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal556.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal557.dll,C,"módulo de centralita solo de otros vehículos (A88,A9,B6,K0,K9,LA)…"
+AWRoot/dtrd/comm/Cal558.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B6,B75C,B78,C84C)…"
+AWRoot/dtrd/comm/Cal559.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88,A88C,A9,B6,B7)…"
+AWRoot/dtrd/comm/Cal560.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88C,A9,B7,B75C,B78)…"
+AWRoot/dtrd/comm/Cal561.dll,C,módulo de centralita solo de otros vehículos (K0)
+AWRoot/dtrd/comm/Cal562.dll,C,"módulo de centralita solo de otros vehículos (K0,P8,R8,X74)"
+AWRoot/dtrd/comm/Cal563.dll,C,"módulo de centralita solo de otros vehículos (B75C,B78,C84C,G95,K0,P8)…"
+AWRoot/dtrd/comm/Cal564.dll,C,módulo de centralita solo de otros vehículos (K0)
+AWRoot/dtrd/comm/Cal565.dll,C,módulo de centralita solo de otros vehículos (K0)
+AWRoot/dtrd/comm/Cal566.dll,C,módulo de centralita solo de otros vehículos (K0)
+AWRoot/dtrd/comm/Cal567.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal568.dll,C,"módulo de centralita solo de otros vehículos (C84C,K0,K9,P8,R8,X74)"
+AWRoot/dtrd/comm/Cal569.dll,C,"módulo de centralita solo de otros vehículos (C84C,CP4,D34,G95,P2,P2JO)…"
+AWRoot/dtrd/comm/Cal570.dll,C,"módulo de centralita solo de otros vehículos (C84C,D34,G95,P2,P2JO,P8)…"
+AWRoot/dtrd/comm/Cal571.dll,C,"módulo de centralita solo de otros vehículos (K0,K9)"
+AWRoot/dtrd/comm/Cal572.dll,C,"módulo de centralita solo de otros vehículos (A88,B6)"
+AWRoot/dtrd/comm/Cal573.dll,C,"módulo de centralita solo de otros vehículos (K0,R8,X74,X83)"
+AWRoot/dtrd/comm/Cal574.dll,C,módulo de centralita solo de otros vehículos (K0)
+AWRoot/dtrd/comm/Cal575.dll,C,"módulo de centralita solo de otros vehículos (C84C,D34,P2,P2JO,P8,R8)…"
+AWRoot/dtrd/comm/Cal576.dll,C,"módulo de centralita solo de otros vehículos (C84C,P8,R8,X74,X83)"
+AWRoot/dtrd/comm/Cal577.dll,C,"módulo de centralita solo de otros vehículos (A88,C84C,CP4,D34,K9,P2)…"
+AWRoot/dtrd/comm/Cal578.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B6,C84C,CP4,D34)…"
+AWRoot/dtrd/comm/Cal579.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88,A9,B6,B7,B78)…"
+AWRoot/dtrd/comm/Cal580.dll,C,"módulo de centralita solo de otros vehículos (B7,T84,X7RR)"
+AWRoot/dtrd/comm/Cal581.dll,C,"módulo de centralita solo de otros vehículos (B78,C84C,G95,P8,R8,X74)…"
+AWRoot/dtrd/comm/Cal582.dll,C,"módulo de centralita solo de otros vehículos (C84C,K0,K9,X7RR,X8)"
+AWRoot/dtrd/comm/Cal583.dll,C,"módulo de centralita solo de otros vehículos (C84C,P8,R8,X74,X83)"
+AWRoot/dtrd/comm/Cal584.dll,C,"módulo de centralita solo de otros vehículos (C84C,P8,R8,X74,X83)"
+AWRoot/dtrd/comm/Cal585.dll,C,"módulo de centralita solo de otros vehículos (A51,A55,A88,A88C,A9,B6)…"
+AWRoot/dtrd/comm/Cal586.dll,C,"módulo de centralita solo de otros vehículos (A88,A88C,B6,D34,E3,P2)…"
+AWRoot/dtrd/comm/Cal587.dll,C,"módulo de centralita solo de otros vehículos (B7,T9)"
+AWRoot/dtrd/comm/Cal588.dll,C,módulo de centralita solo de otros vehículos (G95)
+AWRoot/dtrd/comm/Cal589.dll,C,módulo de centralita solo de otros vehículos (G95)
+AWRoot/dtrd/comm/Cal590.dll,C,"módulo de centralita solo de otros vehículos (A55P,A88,A88C,B6,B75C,B78)…"
+AWRoot/dtrd/comm/Cal592.dll,C,"módulo de centralita solo de otros vehículos (A55,A55P,A88,A9,B7,B78)…"
+AWRoot/dtrd/comm/Cal593.dll,C,"módulo de centralita solo de otros vehículos (A55,A88,A9,B6,B7,B78)…"
+AWRoot/dtrd/comm/Cal594.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal595.dll,C,módulo de centralita solo de otros vehículos (KP0)
+AWRoot/dtrd/comm/Cal596.dll,C,módulo de centralita solo de otros vehículos (KP0)
+AWRoot/dtrd/comm/Cal597.dll,C,"módulo de centralita solo de otros vehículos (B78,C84C,K0,P8,R8,T9)…"
+AWRoot/dtrd/comm/Cal598.dll,C,"módulo de centralita solo de otros vehículos (A88,A9,B6,B78,C84C,CP4)…"
+AWRoot/dtrd/comm/Cal599.dll,C,módulo de centralita solo de otros vehículos (CCP)
+AWRoot/dtrd/comm/Cal6.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal600.dll,C,módulo de centralita solo de otros vehículos (MCV)
+AWRoot/dtrd/comm/Cal601.dll,C,módulo de centralita solo de otros vehículos (KP0)
+AWRoot/dtrd/comm/Cal602.dll,C,"módulo de centralita solo de otros vehículos (X74,X83)"
+AWRoot/dtrd/comm/Cal603.dll,C,"módulo de centralita solo de otros vehículos (CP4,D34,E3,K9,P2,P2JO)…"
+AWRoot/dtrd/comm/Cal604.dll,C,"módulo de centralita solo de otros vehículos (A9,E3,LA,P2)"
+AWRoot/dtrd/comm/Cal605.dll,C,"módulo de centralita solo de otros vehículos (X74,X83)"
+AWRoot/dtrd/comm/Cal606.dll,C,"módulo de centralita solo de otros vehículos (P8,R8,X74,X83)"
+AWRoot/dtrd/comm/Cal607.dll,C,"módulo de centralita solo de otros vehículos (D34,P2,P2JO,X74,X83)"
+AWRoot/dtrd/comm/Cal608.dll,C,"módulo de centralita solo de otros vehículos (P2,X74,X83)"
+AWRoot/dtrd/comm/Cal609.dll,C,"módulo de centralita solo de otros vehículos (P8,R8,X74,X83)"
+AWRoot/dtrd/comm/Cal610.dll,C,"módulo de centralita solo de otros vehículos (A88,A9,B6,P2,P2JO)"
+AWRoot/dtrd/comm/Cal611.dll,C,"módulo de centralita solo de otros vehículos (B78,C84C,CP4,D34,K0,K9)…"
+AWRoot/dtrd/comm/Cal612.dll,C,"módulo de centralita solo de otros vehículos (C84C,K9,R8,X74)"
+AWRoot/dtrd/comm/Cal613.dll,C,"módulo de centralita solo de otros vehículos (A55,A55P,A88,A88C,A9,B6)…"
+AWRoot/dtrd/comm/Cal614.dll,C,"módulo de centralita solo de otros vehículos (A88C,B6,B78,C84C,CP4,D34)…"
+AWRoot/dtrd/comm/Cal615.dll,C,"módulo de centralita solo de otros vehículos (C84C,CP4,D34,K0,K9,P2)…"
+AWRoot/dtrd/comm/Cal619.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal620.dll,C,"módulo de centralita solo de otros vehículos (A88,B6,B78,C84C,CP4,D34)…"
+AWRoot/dtrd/comm/Cal621.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal622.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal623.dll,C,módulo de centralita solo de otros vehículos (KP1)
+AWRoot/dtrd/comm/Cal624.dll,C,módulo de centralita solo de otros vehículos (KP1)
+AWRoot/dtrd/comm/Cal625.dll,C,módulo de centralita solo de otros vehículos (KP1)
+AWRoot/dtrd/comm/Cal627.dll,C,módulo de centralita solo de otros vehículos (X250FL)
+AWRoot/dtrd/comm/Cal628.dll,C,módulo de centralita solo de otros vehículos (KP1)
+AWRoot/dtrd/comm/Cal629.dll,C,módulo de centralita solo de otros vehículos (KP1)
+AWRoot/dtrd/comm/Cal630.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal631.dll,C,módulo de centralita solo de otros vehículos (KP1)
+AWRoot/dtrd/comm/Cal7.dll,C,módulo de centralita solo de otros vehículos (UDS)
+AWRoot/dtrd/comm/Cal8.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal9.dll,B,módulo de centralita no referenciado por nombre en GPC.FDB; sin confirmar
+AWRoot/dtrd/comm/Cal999.dll,C,módulo de centralita solo de otros vehículos (T84)
+AWRoot/dtrd/comm/ConvertGenericLib_vc80.dll,A,conversión bruto<->físico de parámetros (fórmulas)
+AWRoot/dtrd/comm/DLL_PGP.dll,A,núcleo de descripción de centralitas (PGP/MDD ODX) usado por todas las CalNNN.dll
+AWRoot/dtrd/comm/EPD_vc80.dll,B,códigos para pruebas EPD de inyección; sin confirmar
+AWRoot/dtrd/comm/Walt_vc80.dll,C,códigos para motores DV6C/DV6D/Euro6 (no 307)
+AWRoot/dtrd/comm/xerces-c_2_8_PGP.dll,C,runtime Xerces-C 2.8
+AWRoot/usr/DbxDownloader/7z.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/DbxDownloader.exe,C,descarga de actualizaciones
+AWRoot/usr/DbxDownloader/PocoFoundation.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/Qt5Core.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/Qt5Network.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/Qt5Xml.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/UpdInter.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/libadn.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/libcrypto.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/libssl.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/log4cxx_AW.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/unrar.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/DbxDownloader/zlibwapi.dll,C,biblioteca del descargador de actualizaciones
+AWRoot/usr/KillerMMI/KillerMMI.exe,C,cierre de la UI
+AWRoot/usr/PartialTrace/PartialTrace.exe,B,gestión y copia de trazas (dtwr/trace -> \oud\traceActia)
+AWRoot/usr/SPS/SPSCmd.exe,C,utilidad de servicio del sistema
+AWRoot/usr/SecureFolder/SecureFolder.exe,C,bloqueo de carpetas (licencia/integridad)
+AWRoot/usr/ctxviewer/AWRCli.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/DicoSys.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/LtXmlLib5AU_vc80.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/PocoFoundation.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/SharedContextLibU_vc80.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/SharedContextTreeView.exe,B,visor del contexto compartido; útil para depurar en la VM
+AWRoot/usr/ctxviewer/UTF8Converter.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/icudt44.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/icuuc44.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/libcrypto.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/libiconvA.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/libssl.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/sm32.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/ctxviewer/zlibwapi.dll,C,copia de biblioteca para el visor de contexto
+AWRoot/usr/wkhtmltox/wkhtmltopdf.exe,C,informes HTML a PDF

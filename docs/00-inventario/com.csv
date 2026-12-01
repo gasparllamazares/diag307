@@ -1,0 +1,3 @@
+clsid,progid,servidor,tipo(inproc/local),threading,typelib,ruta_en_re_work
+{CFCCB454-80CF-481f-B50A-29112EBB0F85},,C:\APP\ddc\bin\DdcSingleSignOnBHOu.dll,inproc,Apartment,,APP/ddc/bin/DdcSingleSignOnBHOu.dll
+{A67E3996-7BE3-4997-B6A9-2C7BDA745561},,C:\Windows\system32\DRIVERS\UMDF\VCommUsb.dll,inproc,,,AWRoot/extra/Drivers/Vista_7_8_10_x86_x64/dp/AMD64/VCommUsb.dll
