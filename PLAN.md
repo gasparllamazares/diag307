@@ -29,13 +29,13 @@ Saber exactamente qué hay instalado sin arrancar la VM, y decidir qué merece a
 
 La cadena completa desde que el usuario elige "307" hasta que un byte sale por el USB.
 
-- [ ] Cadena de arranque: lanzador de Diagbox → selección de vehículo → PP2000 → proceso que habla con la interfaz
-- [ ] Mecanismos entre componentes: COM, sockets, pipes, memoria compartida, ficheros, línea de comandos, registro de Windows
-- [ ] DLL o DLLs que hablan con la Lexia 3, con su API exportada
-- [ ] **¿PP2000 es un motor genérico que interpreta datos por centralita?** Si lo es: dónde está el intérprete y qué lenguaje o formato interpreta. Es la pregunta más importante del proyecto (ver GUIA.md §1).
-- [ ] Ficheros de configuración y qué controlan
-- [ ] Protecciones y licencias que afecten al análisis (solo documentarlas)
-- [ ] Revisar el triaje con lo aprendido: qué binarios suben a A o B
+- [x] Cadena de arranque: lanzador de Diagbox → selección de vehículo → PP2000 → proceso que habla con la interfaz
+- [x] Mecanismos entre componentes: COM, sockets, pipes, memoria compartida, ficheros, línea de comandos, registro de Windows
+- [x] DLL o DLLs que hablan con la Lexia 3, con su API exportada
+- [x] **¿PP2000 es un motor genérico que interpreta datos por centralita?** **Sí**: `WINCAD.EXE` interpreta los árboles `<arbdiag>` y llama a los CAL solo por nombre de función (`docs/01-arquitectura/motor.md`, `formato-arbdiag.md`).
+- [x] Ficheros de configuración y qué controlan
+- [x] Protecciones y licencias que afecten al análisis (solo documentarlas)
+- [x] Revisar el triaje con lo aprendido: `GestProt.dll` y `CAL224.dll` suben a A; `FNCGPC.DLL` baja a B
 
 **Entregable:** `docs/01-arquitectura/README.md` con diagramas de componentes y de secuencia, y una ficha `docs/binarios/<binario>.md` por cada binario A y B tocado.
 
@@ -61,7 +61,8 @@ Hablar con la Lexia 3 sin el software de Actia. Desbloquea todo lo demás.
 - [ ] Confirmar VID/PID y endpoints de la Lexia 3 del usuario (`lsusb -v -d 103a:`) y anotar su versión de firmware
 - [ ] Descriptores USB: VID/PID, endpoints, tipos de transferencia
 - [ ] `VCommUsb.dll` (x86/x64) y `GestComm.dll` (nivel A): IOCTLs 0x22200C/0x222010/0x222014 → transferencias USB; trama de 12 + 20 bytes, paquetes de 251 bytes, checksum (ya esbozado en `drivers-usb.md`)
-- [ ] Módulos de protocolo `P_*.68K` y `SUPER.PC`: qué cargan en la interfaz y decisión sobre cómo tratarlos en el producto (ver decisiones abiertas en `docs/00-inventario/README.md`)
+- [ ] Descriptores de protocolo `C_*.68k` / `P_*.68K` / `P_*.PRO` (texto en GPC `PROTOCOL`, **no son código 68000**) y `SUPER.PC`: semántica de cada campo con `GestProt.dll` (nivel A), para escribir descriptores propios (`docs/01-arquitectura/comunicacion.md`)
+- [ ] Al capturar, activar en la VM la traza `DbgOut.txt` de PP2000 (`Stream32.ini`, `FileOutput=yes`) para cuadrar cada trama USB con la llamada que la origina
 - [ ] Capturas USB de operaciones conocidas: en bruto en `captures/raw/` (fuera de git) y cada una con su nota en `captures/`
 - [ ] `tools/decode_lexia3.py`: decodificador de capturas que cuadre con el código
 - [ ] Catálogo de comandos de la interfaz: versión, reset, K-line, CAN, tensión, LEDs, firmware
@@ -86,8 +87,9 @@ El corazón de la paridad: todo lo que PP2000 sabe de cada centralita del 307.
 
 - [ ] Leer las bases Firebird con su esquema real (Firebird 2.5 embebido o en contenedor): `GPC_PP2000.FDB`, `DSD.FDB`, `PP2000V1.FDB`
 - [ ] Lista de centralitas del 307 por versión y motor (primera versión: 95 tipos en `pp2000.md` §7)
-- [ ] DLL `CAL<n>.dll` del 307 (nivel B): patrón común de exports `_<FUNCIÓN><ID>` y qué hace cada familia de funciones
-- [ ] CAL de las centralitas VAN/K-line (`P_*.EQU`): medir cuánta lógica de tramas y de decodificación llevan compiladas (**HIPÓTESIS** de `pp2000.md` §6: más que en las CAN). Si es mucha, subir esos CAL a nivel A
+- [x] DLL `CAL<n>.dll` del 307 (nivel B): patrón común de exports `_<FUNCIÓN><ID>` y qué hace cada familia de funciones (`docs/01-arquitectura/cal.md`)
+- [x] CAL de las centralitas VAN/K-line: medir cuánta lógica llevan compilada. **Resultado:** las tramas son plantillas de GPC `COMMAND`; lo compilado es la decodificación, en tablas extraíbles (BSI 224: 2.090 parámetros, 603 averías, 43 fórmulas)
+- [ ] `tools/extract_cal.py`: extractor de las tablas compiladas de los CAL VAN (LID, bit → avería, conversiones), con un juego de patrones por familia de biblioteca. Parte de `tools/fase1_cal_tables.py`. Estimación: 3–4 semanas para las ~45 centralitas VAN
 - [ ] Formatos de datos: estructura, compresión y cifrado, documentados a partir del código que los lee (`docs/05-ecus-307/formatos.md`)
 - [ ] Intérprete de procedimientos (si existe, según la fase 1): instrucciones, semántica y ejemplos
 - [ ] `tools/extract_307.py`: convierte los datos del 307 a nuestro formato
@@ -140,3 +142,4 @@ El corazón de la paridad: todo lo que PP2000 sabe de cada centralita del 307.
 | 2026-12-01 | 0 | Programas de la VM extraídos (132.735 ficheros, 6,5 GB) e inventario inicial: 3.001 binarios PE | `re_work/fs/`, `docs/00-inventario/` |
 | 2026-12-01 | 0 | Análisis en paralelo (drivers/USB, PP2000, Diagbox, registro) y triaje de los 3.023 binarios: A 76 · B 246 · C 2.701 | `docs/00-inventario/README.md` |
 | 2026-12-01 | 2 | El coche del usuario es un **307 VAN** (toma OBD junto a la BSI). PP2000 solo usa `GestComm.dll` de Diagbox, así que el modo experto (solo 307 CAN) pasa a C: A 10 · B 113 · C 2.900 | `docs/00-inventario/triage_variante_van.csv` |
+| 2026-12-02 | 1 | Arquitectura de PP2000 (3 análisis en paralelo): WINCAD es un intérprete genérico; la Lexia hace el enlace con descriptores de texto que pueden ser propios; los CAL VAN llevan la decodificación en tablas extraíbles. Triaje: A 11 · B 112 · C 2.900 | `docs/01-arquitectura/README.md` |

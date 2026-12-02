@@ -1,0 +1,135 @@
+# programa	dirección	nombre	comentario (fase 1, motor). Aplicar con Fase1MotorRename.java
+WINCAD.EXE	004b6952	Str_StartsWith	(linea, prefijo) -> 1 si la línea empieza por el prefijo (LigneCommencePar)
+WINCAD.EXE	004b69a6	Cell_TypeNameFromTagLine	<act/<result/<debut/<mlien/<lien/<sarbre/<test/<titrearbre -> ACT/RES/FIRST/MULTI/LIEN/SOUS ARBRE/TEST/TITRE ARBRE
+WINCAD.EXE	0052e266	Tree_ResolveFilePath	WFTOOLS.CPP: nombre lógico de árbol -> ruta menu/<xx>/NOMBRE.S, MENU__A__B -> subcarpetas, more/, Doc/
+WINCAD.EXE	0052c5d9	TextFile_Open	HIPÓTESIS: abre el .S para lectura por líneas
+WINCAD.EXE	0052c712	TextFile_ReadLine	HIPÓTESIS: devuelve la siguiente línea (0 al final)
+WINCAD.EXE	005f083c	Tree_LoadFromFile	WCELL.CPP: lector de <arbdiag>; DecodeFichier si cifrado (.DCO); crea celdas y partdiag
+WINCAD.EXE	005f067b	Tree_LoadElementBody	guarda el cuerpo de un elemento (texto SGML) hasta su cierre, para interpretarlo después
+WINCAD.EXE	004b6565	TextualElement_ctor	objeto de 0x21 bytes con el texto crudo de un elemento
+WINCAD.EXE	005f1c8c	PartDiag_ctor	objeto <partdiag> (0x48 bytes): <appl> + celda alternativa
+WINCAD.EXE	00457edb	CellAttrNames_ctor	tabla de nombres de atributos poslig,poscol,destl,destc,destouil,destouic,destnonl,destnonc
+WINCAD.EXE	005f2c56	Tree_AddCell	HIPÓTESIS: inserta la celda en la cuadrícula (poscol,poslig)
+WINCAD.EXE	005edc53	TreeManager_BuildTree	"BUILD TREE." / "From SPEED Loader"
+WINCAD.EXE	005edffe	Tree_FindFirstCell	busca la celda <debut> aplicable ("SGML PART SEARCH A CORRECT APPL FIRST CELL")
+WINCAD.EXE	005ee48d	Tree_EndOfTree	celda RES: fin de árbol, vuelta de Gosub o al menú
+WINCAD.EXE	005eeaef	Tree_FollowDest	sigue destc/destl (FIRST)
+WINCAD.EXE	005eec28	Tree_FollowDestAct	sigue destc/destl tras una celda ACT
+WINCAD.EXE	005eed61	Tree_FollowDestTest	celda TEST: elige destoui*/destnon* según la respuesta
+WINCAD.EXE	005eef7c	Tree_FollowLien	celda LIEN: carga otro árbol (nomfichier)
+WINCAD.EXE	005ef1d0	Tree_Gosub	celda SOUS ARBRE: carga subárbol y apila retorno
+WINCAD.EXE	005ef74d	Tree_NextCell	despacho por tipo de celda actual
+WINCAD.EXE	005efa34	Tree_GotoCell	posiciona en una celda; encadena LIEN/SARB
+WINCAD.EXE	005f196d	CellTypeNames_Init	inicializa NOTYPE,TITRE ARBRE,SOUS ARBRE,FIRST,LIEN,MULTI,ACT,TEST,RES,GOSUB,UNDEFINED
+WINCAD.EXE	0041ee26	TreeManager_ReactToStatus	bucle de estados del motor
+WINCAD.EXE	0053f585	Applic_IsApplicable	HIPÓTESIS: carga <appl> (Applic_Load) y lo evalúa contra el contexto
+WINCAD.EXE	0054f44e	Applic_Load	<appl> -> lista de <pour>
+WINCAD.EXE	0054e10e	ApplFor_Load	<pour> -> <descr>, <sauf>, <periode>
+WINCAD.EXE	0054ef85	ApplExcept_Load	<sauf> -> <descr>, <periode>
+WINCAD.EXE	0053efb4	Dtd_GetVersion	lee DtdVersion= (OLD/DTD_FINALE/DTD_MIXTE)
+WINCAD.EXE	0053fac7	ExecTextual_LoadExec	<exec>: lecturezi, lectureziflash, lecturedef(GPC), effdef/effacementdef, testglobal(PVN), identification, tchgtcalcdistance, telecodageauto
+WINCAD.EXE	005458d9	ExecTextual_LoadCellBody	cuerpo de celda: par, lis, exec, mpm/lectureparam, testactionneur(s), telecodage*, apprentissage, operationspecifique, pvn, surequipement, ajoutcontexte...
+WINCAD.EXE	00541e5c	ExecTextual_LoadLectureDef	<lecturedef>/<lecturedefGPC> + <typelecturedef>
+WINCAD.EXE	00542823	ExecTextual_LoadDef	<def typedef caract famille numfich>
+WINCAD.EXE	0054acc3	ExecTextual_LoadMpm	<mpm>/<lectureparam>: <valeur classe>, <famille>, <testval>, <faisceau>
+WINCAD.EXE	0054b826	ExecTextual_LoadValeur	<valeur classe=...> <val> <unit> <mode>
+WINCAD.EXE	0054ab03	ExecTextual_LoadTestValList	<testval> dentro de mpm/tchgtcalcdistance
+WINCAD.EXE	0054ba3d	ExecTextual_LoadTestValeur	LoadTestValeur(FullParam&)
+WINCAD.EXE	0054c39e	ExecTextual_LoadTestActionneur	<testactionneur(s)>: <type>, <famille>, <par>, <voie*>
+WINCAD.EXE	0054c9a3	ExecTextual_LoadExecFuncAppli	<telecodagemanuel>/<apprentissage>/<operationspecifique>: <type>, <famille>, <testval>
+WINCAD.EXE	0054bf2c	ExecTextual_LoadTelecodageConfPvn	<telecodage>/<confpvn>
+WINCAD.EXE	00550dc4	TreeTextual_ParToSheet	<par> -> frase interna $PH$n/$TL$/$PR$ y texto
+WINCAD.EXE	00536dad	PileContexte_Push	pila de contextos (ajoutcontexte)
+WINCAD.EXE	00536e9d	PileContexte_Pop	
+WINCAD.EXE	00402bf3	ActionDo_TreatDefFirst	celda con <lecturedef>
+WINCAD.EXE	00403472	ActionDo_TreatDefSecond	
+WINCAD.EXE	004041bd	ActionDo_UsualTreatFirst	celda ACT/RES ordinaria
+WINCAD.EXE	004055e6	ActionDo_MenuTreatFirst	celda MULTI (menú)
+WINCAD.EXE	00405a44	ActionDo_TreatLectureParamFirst	<mpm>
+WINCAD.EXE	004060d0	ActionDo_TreatLectureParamSecond	
+WINCAD.EXE	004061ef	ActionDo_TreatTelecodageFirst	
+WINCAD.EXE	004063e1	ActionDo_TreatTelecodageSecond	
+WINCAD.EXE	00406468	ActionDo_TreatTestActFirst	<testactionneur>
+WINCAD.EXE	00407e9e	ActionDo_TreatTestActSecond	
+WINCAD.EXE	0040773a	ActionDo_TreatExecFuncAppliFirst	<telecodagemanuel>/<apprentissage>/<operationspecifique>
+WINCAD.EXE	00408004	ActionDo_TreatExecFuncAppliSecond	
+WINCAD.EXE	004081c8	ActionDo_TreatTestGlobalFirst	<testglobal>
+WINCAD.EXE	0041afc6	ActionDo_TreatSurequipement	<surequipement> -> SERVPSA Basket
+WINCAD.EXE	00416fc0	ActionDo_TreatLancePVN	<pvn action>
+WINCAD.EXE	0041c305	ActionDo_TreatEcranInfo	
+WINCAD.EXE	00448075	ActionReact_ReactToLectDef	
+WINCAD.EXE	00453c85	ActionReact_ReactToAffLectureDef	
+WINCAD.EXE	0044c3d7	ActionReact_ReactToLectureParam	
+WINCAD.EXE	0044fc6d	ActionReact_ReactToExecFuncAppli	CteAnswerYes/No -> Next_Cell
+WINCAD.EXE	0043e4dc	ActionReact_ReactToTestGlobal	
+WINCAD.EXE	0042154c	ActionReact_ReactToIdentificationVehicule	
+WINCAD.EXE	0044b110	ActionReact_ReactToMenuItem	Cellule MItemCell / pLinkedCell
+WINCAD.EXE	0047a72e	CadManager_OneRun	"operation de COM demandee"
+WINCAD.EXE	0047a1aa	CadManager_Trace	
+WINCAD.EXE	0046e9d1	CadManager_TraceParamReturned	
+WINCAD.EXE	004f811d	ComManager_CardManagement	IdCard -> método virtual (_LECTUREZI +0x1c ... _PVN_CONTACT +0x98)
+WINCAD.EXE	004facda	ComManagerReel_Run	
+WINCAD.EXE	004fade2	ComManagerReel_EtablirSessionVehicule	COM_VehiculeOpen(nom interne, serie, prise)
+WINCAD.EXE	004fb4b9	ComManagerReel_EtablirSessionCalculo	COM_CalcOpen(handle veh, familia, nombre)
+WINCAD.EXE	0050d950	ComManagerReel_RunIdentification	
+WINCAD.EXE	0050be85	ComManagerReel_RunLectureDef	IdCard _LECTUREDEF
+WINCAD.EXE	0050c506	ComManagerReel_RunEffDef	IdCard _EFFDEF
+WINCAD.EXE	0050c772	ComManagerReel_RunLectPar	IdCard _LECTPAR (mpm)
+WINCAD.EXE	005111c8	ComManagerReel_RunTestAct	IdCard _TESTACT
+WINCAD.EXE	0051155b	ComManagerReel_RunExecFuncAppli	IdCard _EXEC_FUNC_APPLI
+WINCAD.EXE	00510ba9	ComManagerReel_RunLectureZI	IdCard _LECTUREZI
+WINCAD.EXE	00507d51	ComManagerReel_RunLanceTelecodage	IdCard _LANCE_TELECODAGE
+WINCAD.EXE	004ebefc	ComManagerReel_DeterminerTypeLectDef	BSI hôte / BECB centralisé
+WINCAD.EXE	004ed966	AutomateTG_RecupererDefautsDeLaCom	CalcExecFunc("LECTDEF"...)
+WINCAD.EXE	00520a38	GestCad_ExecCalcFunction	(hCalc, &res, nombre, código, param, lgParam) -> CalcExecFunc + espera + GetResult
+WINCAD.EXE	00521d82	GestCad_WaitComEnd	HIPÓTESIS: espera fin de COM (GetStatus)
+WINCAD.EXE	004bd987	ComWrap_VehiculeOpen	-> FNCCOM DllComDynamique::VehiculeOpen
+WINCAD.EXE	004bd9ae	ComWrap_CalcOpen	-> FNCCOM DllComDynamique::CalcOpen
+WINCAD.EXE	004bd9c4	ComWrap_CalcClose	-> FNCCOM DllComDynamique::CalcClose
+WINCAD.EXE	004bd9d2	ComWrap_GetResult	-> FNCCOM DllComDynamique::GetResult
+WINCAD.EXE	004bd9e8	ComWrap_GetStatus	-> FNCCOM DllComDynamique::GetStatus
+WINCAD.EXE	004bda3b	ComWrap_CalcExecFunc	-> FNCCOM DllComDynamique::CalcExecFunc(handle, nombre, param, lg)
+WINCAD.EXE	004bdb2f	ComWrap_OpenSessionParam	
+WINCAD.EXE	004bdb71	ComWrap_OpenSession	
+WINCAD.EXE	00526e02	InfoBurDiag_Extract	línea de comandos shtNoVehicule=, ppsVehArchi=... -> LB_NOM_INTERNE_VEHICULE
+SM32.DLL	0040814f	SentenceExpander_ParseText	token @P<n>-<dico>, @T<texto>, @\*<valor>, @\+, @\n, @\t
+SM32.DLL	00408bde	SentenceExpander_ReplaceStarInText	sustituye el primer '*' (último en RTL)
+SM32.DLL	004078b7	SentenceExpander_AppendReplaceStar	añade "@\*" + valor
+SM32.DLL	004077a6	SentenceExpander_ConcatCode	añade "@P<n>-<dico>" (THESAU por defecto)
+SM32.DLL	00407ea0	SentenceExpander_AddBuffer	añade con separador "@\+" salvo tras ciertos símbolos
+SM32.DLL	00407fac	SentenceExpander_GetDisplayText	parte la cadena en tokens '@' y llama a ParseText
+SM32.DLL	0040169d	Dico_GetPhrase	frase n del diccionario (DBZ)
+SM32.DLL	00401828	Dico_GetStringInDBZ	
+SM32.DLL	00401524	Dico_SetDBZFileFullName	
+FNCGPC.DLL	00402a7c	FdbJdd_GetPhraseCodeDefautEx	FAULIB por código de avería (FAULT/I_ECUFAU)
+FNCGPC.DLL	00401fac	FdbIea_CorrespondanceIEA	ECUIEACODE por vehículo/familia/ECU
+FNCGPC.DLL	004082b2	InfosDefauts_InterrogerBD	
+FNCGPC.DLL	00408c1c	InfosDefauts_ConstruireRequete	
+FNCGPC.DLL	0040db0c	FiltrageDefauts_ConstruireRequete	
+WINCAD.EXE	004bda72	ComWrap_InitialiseDVA	-> FNCCOM DllComDynamique::Initialise (API DVA de averías)
+WINCAD.EXE	004bda7c	ComWrap_DonneVA	-> DllComDynamique::Donne_VA (valores asociados a una avería)
+WINCAD.EXE	004bda98	ComWrap_DonneNbVA	-> DllComDynamique::Donne_Nb_VA
+WINCAD.EXE	004bdaab	ComWrap_DonneDefaut	-> DllComDynamique::Donne_Defaut
+WINCAD.EXE	004bdabe	ComWrap_DonneCodeDefaut	-> DllComDynamique::Donne_CodeDefaut
+WINCAD.EXE	004bdad1	ComWrap_DonneLocalisationDefaut	-> DllComDynamique::Donne_LocalisationDefaut
+WINCAD.EXE	004bdae4	ComWrap_DonneStatutDefaut	-> DllComDynamique::Donne_StatutDefaut
+WINCAD.EXE	004bdaf7	ComWrap_DefautPossedeVA	-> DllComDynamique::Defaut_Possede_VA
+WINCAD.EXE	004bdb05	ComWrap_DonneNbDefauts	-> DllComDynamique::Donne_Nb_Defauts
+WINCAD.EXE	004e558c	LibelleDefaut_ctor	BdD_MenuLectDef::getNomMenu (MENU_DEF) -> tabla de textos de avería
+WINCAD.EXE	004e5ea3	LibelleDefaut_LoadTable	carga el árbol de la tabla (Tree_ResolveFilePath)
+WINCAD.EXE	004e5923	LibelleDefaut_IsGpcSource	<lecturedefGPC> -> textos desde GPC
+WINCAD.EXE	004e993c	AutomateRecupDef_Execute	CAutomateRecupererDefautsDeLaCOM::execute
+WINCAD.EXE	004f0053	AutomateRecupDef_Factory	LECT_DEF_STANDARD / COMPLETE / TG / PVN
+WINCAD.EXE	004f7330	ComManager_ExtractTag	extrae $XX$ del resultado de LECTUREZI
+WINCAD.EXE	004fd365	ComManagerReel_GetFamillesTestGlobal	
+WINCAD.EXE	00512612	ComManagerReel_RunComPvn	
+WINCAD.EXE	0045696c	Cell_CreateFromTagLine	extrae atributos nombre=valor de la línea de apertura de la celda (atol para posiciones)
+WINCAD.EXE	0041f754	ActionDo_Dispatch	elige Action_Do::*First/*Second según el tipo de acción de la celda ("FONCTIONNALITE NON SUPPORTEE")
+WINCAD.EXE	00421155	TreeManager_Step	llamado por CadManager_OneRun; llama a ActionDo_Dispatch y ReactToStatus ("End Moteur")
+WINCAD.EXE	00420dae	TreeManager_LoadTreeFile	"Can not load and treat this file", "Wrong sgml markers certainly"
+WINCAD.EXE	0040d292	TreeManager_GotoMenu0000	vuelve al árbol raíz menu0000
+WINCAD.EXE	005382c4	Contexte_BuildDescriptorList	lista de descriptores del contexto: ACTIA, PP2000 / MODE_INDEPENDANT, LANGUE_<idioma>, V4, campos del contexto (nombre interno, motor, sistemas, opciones…), "M_…"
+WINCAD.EXE	0053b204	DescrList_Contains	construye la lista (Contexte_BuildDescriptorList) y compara el descriptor con cada elemento (string::compare)
+WINCAD.EXE	00533a9d	Descr_IsInContext	HIPÓTESIS: <descr> presente en el contexto
+WINCAD.EXE	0053c259	ApplExcept_Match	HIPÓTESIS: evalúa <sauf> (llama a Descr_IsInContext)
+WINCAD.EXE	0053cb85	ApplFor_Match	HIPÓTESIS: evalúa un <pour> (descr + sauf)

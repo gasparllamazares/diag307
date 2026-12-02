@@ -46,7 +46,7 @@ flowchart TD
   - Troceo en paquetes de 251 bytes con secuencia de 6 bits.
   - Checksum en complemento a uno.
   - Respuestas ACK `0x06` / NAK `0x15`.
-- **La interfaz se programa en tiempo de ejecución:** `ChargeProtocolFile` le carga módulos de protocolo `P_*.68K`, que parecen código 68000. Los comandos de sistema están en `AWRoot/dtrd/comm/data/SUPER.PC`.
+- **La interfaz se programa en tiempo de ejecución:** `ChargeProtocolFile` le carga descriptores de protocolo `C_*.68k` / `P_*.68K`. **Corrección de la fase 1:** no son código 68000, sino texto ([../01-arquitectura/comunicacion.md](../01-arquitectura/comunicacion.md)). Los comandos de sistema están en `AWRoot/dtrd/comm/data/SUPER.PC`.
 - **Firmware:** el de la VM es 4.4.0 (`dtrd/firmware/appli.com`). La última Lexia leída tenía la 4.3.7, así que Diagbox o "PSA Interface Checker" (`MajAppCom.exe`) pueden proponer actualizar. **No aceptar** (regla 8).
 
 ### 2. PP2000: motor genérico + datos + una DLL por tipo de centralita
@@ -101,9 +101,5 @@ No hay COM, ODBC ni BDE en la cadena. Los componentes se comunican con `.ini`, e
 1. ~~**Variante del 307 del usuario: VAN o CAN.**~~ **Resuelta: 307 VAN** (ver §3). Falta saber motor, año y caja para elegir qué inyección, BSI y caja se estudian primero.
 2. **PID real de la Lexia 3 del usuario:** `lsusb -v -d 103a:` con la interfaz conectada al PC.
 3. **Firmware de la Lexia del usuario:** anotarlo antes de abrir Diagbox. Rechazar actualizaciones.
-4. **Módulos de protocolo `P_*.68K`:** la interfaz los necesita cargados para hablar con las centralitas, y son código de Actia. Hay dos opciones:
-   - que el producto los lea en tiempo de ejecución de una instalación local que indique el usuario, sin incluirlos nunca en el producto (regla 5);
-   - escribir módulos propios.
-
-   Se decide en la fase 3, cuando se sepa qué hacen exactamente.
-5. **Abrir las bases Firebird de verdad:** los agentes usaron lectores heurísticos. En la fase 5 hace falta Firebird 2.5, embebido o en contenedor, para leerlas con su esquema real.
+4. ~~**Módulos de protocolo `P_*.68K`.**~~ **Resuelta en la fase 1:** son descriptores de texto, y la Lexia hace el enlace a partir de ellos. El producto escribirá descriptores propios desde la especificación, que se completa en la fase 3 con `GestProt.dll`.
+5. **Abrir las bases Firebird de verdad:** los agentes de la fase 0 usaron lectores heurísticos. En la fase 1 ya hay un lector tipado con blobs (`tools/fase1_com_fdb.py`). Falta comprobarlo contra Firebird 2.5, embebido o en contenedor, en la fase 5.

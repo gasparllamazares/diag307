@@ -33,6 +33,10 @@ Para sacar más ficheros de la imagen sin montarla:
 - **Diagbox** (`AWRoot`): lanza PP2000 con `CreateProcessW` desde `PortailPSA`. Para el 307 CAN (arquitectura T6) tiene además su propio modo experto: `dtrd/comm/CalNNN.dll` + `GPC.FDB`, y árboles `dtrd/tree/Vehicle/T6`.
 - **307 VAN** = solo PP2000 (vehículo «307»). **307 CAN** = PP2000 («T5_CAN») y Diagbox experto.
 - **El coche del usuario es un 307 VAN** (bi-VAN/CAN; toma OBD a la izquierda del volante, junto a la BSI). Prioridad: rama `307` de PP2000; la rama `T5_CAN` va después. El modo experto de Diagbox está en nivel C; de Diagbox solo se usa `GestComm.dll`.
+- **Fase 1** (detalle en `docs/01-arquitectura/README.md`):
+  - `WINCAD` es un **intérprete genérico** de árboles (formato en `formato-arbdiag.md`) y llama a los CAL solo por nombre de función.
+  - **La Lexia hace el enlace** (init, KWP2000, tiempos, *tester present*, pasarela BSI) a partir de descriptores de texto `C_*.68k`/`P_*.68K` guardados en GPC `PROTOCOL`. No son código 68000, y el producto puede escribir los suyos.
+  - Los CAL VAN llevan la **decodificación en tablas extraíbles** (LID, bit → avería, fórmulas). Las tramas son plantillas de GPC `COMMAND`.
 - Las herramientas de lectura ya escritas están en `tools/` (`pp2000_*.py`, `diagbox_*.py`, `drivers_usb_pe.py`, `registry_dump.py`): reutilizarlas antes de escribir otras.
 
 ## Estructura
@@ -61,7 +65,7 @@ En git entra todo lo de arriba más `CLAUDE.md`, `PLAN.md`, `GUIA.md` y `PROMPTS
 
 1. **Evidencia.** Toda afirmación técnica en `docs/` cita su evidencia: binario + función/dirección, fichero + offset, o captura + número de trama. Lo no verificado se marca como **HIPÓTESIS**.
 2. **Triaje antes de profundizar** (GUIA.md §2). Nivel A: cada función del camino documentada en `docs/binarios/` y renombrada en Ghidra. Nivel B: API y comportamiento. Nivel C: una fila en `binarios.csv`. No analizar a fondo nada que no esté en el camino de una función de la matriz de paridad.
-3. **Seguimiento siempre al día.** Al avanzar, actualizar `estado` y los contadores de funciones en `binarios.csv`, las columnas de etapa en `paridad.csv`, las casillas y el registro de `PLAN.md`. Después, ejecutar `python3 -I tools/progress.py`. Los formatos de los CSV están en la cabecera de ese script.
+3. **Seguimiento siempre al día.** Al avanzar, actualizar `estado` y los contadores de funciones en `binarios.csv`, las columnas de etapa en `paridad.csv`, las casillas y el registro de `PLAN.md`. Los agentes no tocan `binarios.csv`: escriben `docs/<fase>/seguimiento_*.csv` y se vuelca con `python3 -I tools/merge_seguimiento.py` (si se vuelve a ejecutar `merge_triage.py`, ejecutar después `merge_seguimiento.py`, que tiene la última palabra). Después, ejecutar `python3 -I tools/progress.py`. Los formatos de los CSV están en la cabecera de ese script.
 4. **Datos no confiables.** Los ficheros de la VM se analizan de forma estática (REA, Ghidra, ILSpy) o dentro de la VM. Nunca se ejecutan en el host. Los scripts de análisis viven en `tools/` y se ejecutan con `python3 -I`.
 5. **Reimplementar, no copiar.** El código nuevo se escribe a partir de las especificaciones de `docs/`, no traduciendo pseudocódigo. `app/` y `db/` no incluyen binarios, DLLs ni bases de datos de PSA o Actia. Los datos de centralitas convertidos desde PSA van a `db/local/` (fuera de git) y se generan desde la instalación local del usuario.
 6. **Seguridad del vehículo.** Por defecto, solo lectura. Todo lo que escribe o actúa exige confirmación explícita del usuario en ese momento, con copia de seguridad previa del valor actual, motor parado salvo que el procedimiento diga otra cosa y batería con cargador: borrado de averías, actuadores, escrituras/telecodificación, rutinas, procedimientos, reset, acceso de seguridad y descargas.

@@ -1,0 +1,85 @@
+programa,direccion,nombre,comentario
+GestComm.dll,100011a0,GestComm_GetCurrentVciIndex,índice de la VCI activa; -1 si no hay
+GestComm.dll,1001d4c0,CRouter_GetInstance,singleton CRouter (0xC40 B)
+GestComm.dll,1001d360,CRouter_GetCurrentDriver,driver (CDriver*) de la VCI activa
+GestComm.dll,1001c7b0,CRouter_LoadCommDrivers,llamado por _CreateRouter
+GestComm.dll,1001d870,CRouter_BuildDrivers,lee Gestcomm.ini (ToolName/DriverType/LinkType/Trace...)
+GestComm.dll,10020e60,CRouter_CreateUsbDrivers,instancia CUSBCommDriver por dispositivo UUM
+GestComm.dll,10021370,CRouter_EnumVciDevices,lista de VCI (usada por _RouteECU)
+GestComm.dll,100228f0,CRouter_InitSharedVciMemory,lee SharedVciMemName
+GestComm.dll,10003530,GestComm_DriverSendCommand,llama a CDriver::SendCmd (vtable +0x0c)
+GestComm.dll,10003650,GestComm_DriverGetResult,llama a CDriver::GetResult (vtable +0x10)
+GestComm.dll,10029700,CUSBCommDriver_Init,vtable +0x04
+GestComm.dll,10029780,CUSBCommDriver_SendCmd,trocea en MaxBlockSize y arma la cabecera VCI de 12 B
+GestComm.dll,1002a830,CUSBCommDriver_GetResult,sirve la respuesta leída con 0x222010
+GestComm.dll,1002df00,UUM_DeviceIoControl,0x22200C y lectura inmediata 0x222010
+GestComm.dll,1002de10,UUM_OpenDevice,abre \\?\usb#vid_103a... por transacción
+GestComm.dll,1002dd40,UUM_EnumDevices,enumera dispositivos Actia por máscara de tipo
+GestComm.dll,1002f140,UUM_EnumByInterfaceGuid,SetupDiGetClassDevsA({75A835F4-...})
+GestComm.dll,1002e1a0,UUM_ReadSerialNumber,comando 0x09 lectura EEPROM
+GestComm.dll,1000e5f0,CDriver_GetSysCmdTimeout,timeout de SUPER.PC para Code cal 0
+GestComm.dll,100155e0,CProtocolV2_BuildFrame,cabecera de 10 B (USB2/BT); no es la de la Lexia 3 USB
+GestComm.dll,1002c2c0,CUSBGenDriver_SendCmd,LinkType USB2
+GestComm.dll,1002c730,CUSBGenDriver_GetResult,LinkType USB2
+GestComm.dll,10009a00,GestComm_GetLogger,objeto de log global
+GestComm.dll,10009a70,GestComm_LogWrite,escribe una línea de log
+GestComm.dll,10009c90,GestComm_OpenLogFile,Log_Gestcomm.txt
+GestComm.dll,10027d30,CSpyAndSim_Load,HKCU\Software\Actia\SpyAndSim
+CommCAL.dll,004102a4,C_Comm_GetInstance,singleton C_Comm (+0x2c = C_DriverManager)
+CommCAL.dll,00418e90,C_DriverManager_LoadGestComm,Gestcomm_Path + 17 GetProcAddress
+CommCAL.dll,0041922c,C_DriverManager_FreeGestComm,FreeLibrary
+CommCAL.dll,00419248,DM_CreateRouter,-> _CreateRouter
+CommCAL.dll,00419260,DM_InitialiseCommBoard,-> _InitialiseCommBoard
+CommCAL.dll,00419290,DM_ResetCommBoard,-> _ResetCommBoard
+CommCAL.dll,004192c0,DM_RouteECU,-> _RouteECU
+CommCAL.dll,004192fc,DM_RemoveECU,-> _RemoveECU
+CommCAL.dll,0041931c,DM_SetPlusVBat,-> _SetPlusVBat
+CommCAL.dll,00419350,DM_TestCommunication,-> _Test_Communication
+CommCAL.dll,00419380,DM_MesureTension,-> _MesureTension
+CommCAL.dll,004193c4,DM_BoardGetInfo,-> _BoardGetInfo
+CommCAL.dll,00419440,DM_SendCommand,-> _SendCommand
+CommCAL.dll,004194a0,DM_GetResult,-> _GetResult (reserva y copia el búfer)
+CommCAL.dll,00419514,DM_ChargeProtocolFile,-> _ChargeProtocolFile
+CommCAL.dll,0041957c,DM_ChargeOneProtocolFile,-> _ChargeOneProtocolFile
+CommCAL.dll,004195b8,DM_OpenCommSession,-> _OpenCommSession
+CommCAL.dll,004195f8,DM_CloseCommSession,-> _CloseCommSession
+CommCAL.dll,00419624,DM_GetCommSessions,-> _GetCommSessions
+CommCAL.dll,0041968c,DM_CleanupXS,-> _CleanupXS
+CommCAL.dll,00412e8c,C_Comm_SendCommand,_COM_SendCommand
+CommCAL.dll,004129b0,C_Comm_GetResult,_COM_GetResult
+CommCAL.dll,00412cfc,C_Comm_ChargeProtocolFile,_COM_ChargeProtocolFile
+CommCAL.dll,0041298c,C_Comm_RouteECU,_COM_RouteECU
+CommCAL.dll,00412f80,C_Comm_ExecuteServiceUnit,construye la petición DSD y la envía
+CommCAL.dll,00414524,C_Comm_GetServiceUnitExecutionStatus,-> DM_GetResult
+CommCAL.dll,00413250,C_Comm_OpenDSD,abre una versión (ECUVEID)
+CommCAL.dll,00413408,C_Comm_OpenDiagService,servicio por SERSNAME
+CommCAL.dll,00413588,C_Comm_OpenDiagServiceUnit,unidad por SERUNSNAME o byte 2
+CommCAL.dll,00413758,C_Comm_IdentifyDSD,IDENTIF -> ECUVER
+CommCAL.dll,0041e6a8,C_DiagService_GetServiceUnit,HIPÓTESIS
+CommCAL.dll,00418670,C_DiagServiceUnit_GetRequestSize,HIPÓTESIS
+CommCAL.dll,004186bc,C_DiagServiceUnit_BuildRequest,HIPÓTESIS
+CommCAL.dll,004186ec,C_DiagServiceUnit_SetRequest,HIPÓTESIS
+CommCAL.dll,004147c0,C_Comm_GetServiceUnitECUAnswer,bytes de la centralita
+CommCAL.dll,00414a88,C_Comm_GetServiceUnitAllParamsValue,decodifica parámetros
+CommCAL.dll,00414908,C_Comm_GetParamConversionFormula,CONVFORM
+COMMVEH.DLL,00416752,C_Cal_Charger,lee ECU/ECUTYPE de GPC (log C_Cal::Charger)
+COMMVEH.DLL,00416d79,C_Cal_OpenComm,protocolo + RouteECU + ChargeProtocolFile
+COMMVEH.DLL,004171ee,C_Cal_ExeFnc,ejecuta <FUNC><ID> del CAL o de la base
+COMMVEH.DLL,004196e6,C_Cal_RouteECU,-> C_CommCal_RouteECU
+COMMVEH.DLL,00418265,C_Cal_Com,Buf::com -> comando por nombre
+COMMVEH.DLL,004182f0,C_Cal_SendGpcCommand,comando de GPC COMMAND (D fijo / + del llamante)
+COMMVEH.DLL,004232ce,C_Cal_SendCommandDirect,HIPÓTESIS (OBD1OnGround y otros)
+COMMVEH.DLL,00408368,CBDCom_GetProtocol,PROTOCOL+PROTTYPE (ficheros y PROTCMDn)
+COMMVEH.DLL,00421e91,Buf_FindCommand,recherche commande (camino DSD)
+COMMVEH.DLL,00427bc9,C_DAP_DLLAppContext_LoadAppFuncDLL,LoadLibrary com\cal%ld.dll
+COMMVEH.DLL,004300f8,C_CommCal_LoadFuncCommCAL,61 GetProcAddress de CommCAL
+COMMVEH.DLL,0042fce8,C_CommCal_GetInstance,singleton C_CommCal (0xDC B)
+COMMVEH.DLL,004313e5,C_CommCal_RouteECU,-> _COM_RouteECU
+COMMVEH.DLL,004314ae,C_CommCal_ChargeProtocolFile,-> _COM_ChargeProtocolFile
+COMMVEH.DLL,004315bb,C_CommCal_SendCommand,-> _COM_SendCommand
+COMMVEH.DLL,00431685,C_CommCal_GetResult,-> _COM_GetResult
+COMMVEH.DLL,00431ff8,C_CommCal_ExecuteServiceUnit,-> _COM_executeServiceUnit
+COMMVEH.DLL,00430f08,C_CommCal_OpenCommSession,-> _COM_openCommSession
+COMMVEH.DLL,0043146c,C_CommCal_RemoveECU,-> _COM_RemoveECU
+COMMVEH.DLL,00431221,C_CommCal_MesureTension,-> _COM_MesureTension
+COMMVEH.DLL,004325c7,C_CommCal_SendAndGetResult,SendCommand + GetResult

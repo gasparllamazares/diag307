@@ -12,8 +12,8 @@ El único software que usa esta interfaz con el 307 es Diagbox 9.91 / PP2000. Ll
 
 | Fase | Estado |
 |---|---|
-| 0. Inventario y triaje | Cerrada: 3.023 binarios clasificados, 10 a fondo para el 307 VAN |
-| 1. Arquitectura del software | En curso |
+| 0. Inventario y triaje | Cerrada: 3.023 binarios clasificados; 11 se estudian a fondo para el 307 VAN |
+| 1. Arquitectura del software | Cerrada: PP2000 es un intérprete genérico de árboles; la Lexia hace el enlace ([resumen](docs/01-arquitectura/README.md)) |
 | 2–8. Mapa funcional, interfaz, protocolos, datos, prototipo, producto, escritura | Pendientes |
 
 El detalle está en [PLAN.md](PLAN.md). Para ver el panel de progreso: `python3 -I tools/progress.py` y abrir `progress.html`.
