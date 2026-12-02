@@ -1,0 +1,104 @@
+programa,direccion,nombre,comentario
+/x86/VCommUsb.dll,10002472,VCU_OnPrepareHardware,lee el nombre del dispositivo; llama a VCU_SetupUsbPipes; consulta la velocidad USB (QueryDeviceInformation tipo 1)
+/x86/VCommUsb.dll,10001da0,VCU_SetupUsbPipes,descriptor de dispositivo (idProduct -> tipo); interfaz 0; exige 2 endpoints bulk de >=64 B; guarda IN en +0x20 y OUT en +0x24
+/x86/VCommUsb.dll,10001cb5,VCU_DeviceTypeFromPid,tabla 0x100011d8 {tipo u8; pid u16}: F000->5 F001->6 F002->7 F007->8 F008->9 FF08->9; guarda el tipo en +0x38
+/x86/VCommUsb.dll,10001bb4,VCU_ConfigureDevice,crea la cola de IOCTL y la interfaz de dispositivo con referencia vcommusb%u
+/x86/VCommUsb.dll,10002a5b,VCU_CreateIoQueue,objeto de cola (0x1c B): +0x14 respuesta pendiente; +0x18 su tamaño
+/x86/VCommUsb.dll,10002ab0,VCU_OnDeviceIoControl,0x22200C enviar; 0x222010 resultado; 0x222014 cadena de versión del driver; otro -> 0x80070001
+/x86/VCommUsb.dll,10002802,VCU_IoctlSendCommand,valida entrada (>=12 B y >=12+len; len<0x1F4D si no estado 0x39/0x3A) y salida (>=4 B); salida de 8 B {u16 estado enlace; u16 estado firmware; u32 tamaño}
+/x86/VCommUsb.dll,100028f8,VCU_IoctlGetResult,entrada u32 tamaño pedido; copia min(pedido; guardado) de la respuesta guardada; la libera si se pidió entera
+/x86/VCommUsb.dll,10003360,VCU_ExecuteCommand,arma la trama USB; ejecuta la transacción; traduce errores de enlace (01->98 02->99 0B->9D E7->97 E8->9A E9->9B FA->9C FD->66); estado firmware = respuesta[0x0E]
+/x86/VCommUsb.dll,10003a43,VCU_BuildUsbFrame,cabecera de 20 B: [0]codeCal [1]codeCom [2..3]longitud u16 LE [4]bloque (AA/55) [5..19]=0; el timeout NO se envía
+/x86/VCommUsb.dll,100031e2,VCU_Transaction,plazo global = timeout del comando; op 0x40 envía la trama; op 0x41 sondea hasta 'B' con byte3=0; op 0x43 pide el resultado; recibe con VCU_ReceiveData
+/x86/VCommUsb.dll,10002c57,VCU_SendPackets,trocea en paquetes [op][tipo][len+1][ctrl][carga<=251][cks]; reenvía hasta 3 veces; la secuencia avanza con ACK/B/D
+/x86/VCommUsb.dll,10002bef,VCU_CountPackets,ceil(longitud/251) (mínimo 1) si tipo<3 o 5..9
+/x86/VCommUsb.dll,10002c33,VCU_CtrlByte,0x80 primer paquete | 0x40 último | secuencia & 0x3F
+/x86/VCommUsb.dll,10002ba0,VCU_WritePacket,si se pide añade el checksum al final y escribe en la tubería OUT
+/x86/VCommUsb.dll,10003b16,VCU_Checksum8,suma de 8 bits; complemento a uno si se pide
+/x86/VCommUsb.dll,10003b3e,VCU_VerifyChecksum,válido si suma(bytes)+cks == 0xFF
+/x86/VCommUsb.dll,10003761,VCU_ReadReply,lee hasta 64 B (mínimo 3) y clasifica 06/15/42/44; otro byte conocido -> E9; desconocido -> FA; fallo de lectura -> FD
+/x86/VCommUsb.dll,10003642,VCU_ClassifyReply,06 -> ok; 15 -> reintento; 42/44 -> ok; E9/FA -> espera el plazo y reintento; FD -> reintento
+/x86/VCommUsb.dll,10003610,VCU_RetryCounter,hasta 3 reintentos (4 envíos en total)
+/x86/VCommUsb.dll,100034a8,VCU_CheckAck,ACK válido solo para op 0x40/0x45 y >=3 B
+/x86/VCommUsb.dll,10003502,VCU_CheckNak,NAK válido para op 40/41/43/45 y >=4 B; código de error = byte 3
+/x86/VCommUsb.dll,10003568,VCU_CheckBusy,'B' válido solo para op 0x41 y >=4 B
+/x86/VCommUsb.dll,100035bc,VCU_CheckData,'D' válido solo para op 0x43 y >=3 B
+/x86/VCommUsb.dll,100036f7,VCU_IsKnownReplyByte,06; 15; 0x20..0x24; 0x40..0x44
+/x86/VCommUsb.dll,10002fd9,VCU_ReceiveData,recibe paquetes 'D' (búfer 0x1F60); ACK por paquete bueno; NAK y hasta 3 reintentos por paquete malo
+/x86/VCommUsb.dll,10003839,VCU_ReadDataReply,lee el siguiente paquete (si no hay ya >=3 B) y lo clasifica (15 o 44)
+/x86/VCommUsb.dll,100038d7,VCU_ReadDataPacket,'D': lee len+4 B; comprueba checksum y secuencia; carga = len-1 B
+/x86/VCommUsb.dll,10003726,VCU_ParseCtrlByte,bit7 primero; bit6 último; bits0..5 secuencia
+/x86/VCommUsb.dll,10003bda,VCU_ReadExact,lee en trozos de 64 B hasta n bytes; checksum malo -> estado 01
+/x86/VCommUsb.dll,10002eb4,VCU_SendAck,ACK del PC: [06][byte0 recibido][tipo] (3 B; sin checksum)
+/x86/VCommUsb.dll,10002f15,VCU_SendNak,NAK del PC: [15][byte0 recibido][tipo][código] (4 B; sin checksum)
+/x86/VCommUsb.dll,10003ab5,VCU_PipeWrite,escritura síncrona en la tubería OUT con timeout en ms; error -> 0x35; corta -> 0x96
+/x86/VCommUsb.dll,10003b61,VCU_PipeRead,lectura síncrona de la tubería IN con timeout en ms; error -> 0x37; corta -> 0x96
+/x86/VCommUsb.dll,100020ed,VCU_WdfWriteSync,IWDFIoRequest FormatRequestForWrite sobre la tubería +0x24 y Send síncrono con timeout
+/x86/VCommUsb.dll,10002244,VCU_WdfReadSync,IWDFIoRequest FormatRequestForRead sobre la tubería +0x20 y Send síncrono con timeout
+/x86/VCommUsb.dll,100039fb,VCU_TimerStart,plazo = GetTickCount + ms
+/x86/VCommUsb.dll,10003a18,VCU_TimerStop,plazo = 0
+/x86/VCommUsb.dll,10003a21,VCU_TimerExpired,true si plazo != 0 y vencido
+/x64/VCommUsb.dll,180002df0,VCU64_OnDeviceIoControl,gemelo x64 de 10002ab0 (sub r9d 0x22200c)
+/x64/VCommUsb.dll,180002f24,VCU64_IoctlSendCommand,gemelo x64 de 10002802 (cmp 0x1f4c)
+/x64/VCommUsb.dll,180003260,VCU64_SendPackets,gemelo x64 de 10002c57 (imul 0xfb; 0xfc; 0x80/0x40; and 0x3f)
+/x64/VCommUsb.dll,18000358c,VCU64_ReceiveData,gemelo x64 de 10002fd9 con ACK/NAK en línea ([06]/[15] en rsp+0x80)
+/x64/VCommUsb.dll,180003c58,VCU64_ExecuteCommand,gemelo x64 de 10003360 (búfer 0x1f60)
+/GestProt.dll,1000ab70,GP_DllMain,crea el contexto global (0xF B): +0 conf; +4 protocolo; +0xC código de modo degradado
+/GestProt.dll,10005400,GP_LoadConf,carga un C_* (28 B) y crea la clase de protocolo según el tipo: 0-3/0xE CProtPSA2x; 4-9/0xB-0xD/0xF-0x11 CProtDOC; 0xA/0x12 CProtBOSCH
+/GestProt.dll,100046c0,GP_CopyConfText,exige exactamente 28 B (si no estado 0x22)
+/GestProt.dll,10004740,GP_ParseConf,campos de C_*: [0..1] codeCal; [2..3] cmd init; [4..5] cmd fin; [6..8] línea; [9..10] UB/+n; [11..12] KL/K/L/XX; [13..14] protocolo; [15] N/O; CAN: velocidad por [13..14]
+/GestProt.dll,10004d10,GP_ConfKLine,protocolo K: K0-3 -> tipo 0; K4 -> 1; K5 -> 2; K6-8 -> 0xE; B1/B2 -> 0xA; IS -> 0x12; línea por tabla 0x1000d5f8 (pin de la toma)
+/GestProt.dll,10004f40,GP_ConfCan,protocolo C<x>/R1/R2 -> tipo 4..0x11; línea C01..C05/L00/L01/S00 por tabla 0x1000d688
+/GestProt.dll,100051b0,GP_GetLines,pines de la toma según [6..8] del C_* (tabla 0x1000d898: C01 3/8; C02 6/14; C03 3/11; C04 1/9)
+/GestProt.dll,10005310,GP_GetInfosConf,copia la estructura de configuración (incluye +0x1d = desplazamiento de cabecera 5 o 0)
+/GestProt.dll,10005660,GP_GetBaudRate,velocidad: K -> del P_* (método +0x1c); CAN -> de la configuración
+/GestProt.dll,100078f0,GP_LoadProt,copia el P_* y llama a Init (+0) y Parse (+8) de la clase de protocolo
+/GestProt.dll,1000b740,GP_HexToBytes,sscanf %2x por pares
+/GestProt.dll,10001170,CComParamBuilder_Build,traduce C_*+P_* a comparams (CP_P1Min... CP_TIdle CP_TInil CP_TWup CP_Baudrate CP_TesterPresent* CP_Can*)
+/GestProt.dll,10009110,CProtPSA2x_ctor,K-line KWP2000 PSA; objeto 0x7799 B; 40 ranuras de comando de 0x2F8 B
+/GestProt.dll,10009160,CProtPSA2x_InitDefaults,valores por defecto de P1-P4 (N y E) W1-W5 TIniL TWup según el tipo
+/GestProt.dll,100093a0,CProtPSA2x_GetParamValue,ID 1 baudios; 6-0xD P1min..P4max; 0xE-0x12 W; 0x13 TIdle; 0x14 TIniL; 0x15 TWup; 0x1A-0x1C de la ranura
+/GestProt.dll,100096a0,CProtPSA2x_Parse,P_* = n registros de 45 caracteres (si no estado 6); [1..2] debe ser el codeCal del C_* (si no estado 0xD)
+/GestProt.dll,100097e0,CProtPSA2x_ParseRecord,P/W/C-tiempo -> ParseTiming; resto -> ranura del comando [3..4] y ParseCmdRecord
+/GestProt.dll,10009b70,CProtPSA2x_ParseTiming,P[5]=1..4 / W[5]=1..5; valor [6..10] x1000 si [11]=S; [12] m=mín M=máx; [14] N/E; C con [12]=W -> TWup; [12]=0 -> TIniL
+/GestProt.dll,10009c90,CProtPSA2x_FindCmdSlot,busca o reserva la ranura del Code Com (máx. 40; si no estado 7)
+/GestProt.dll,10009da0,CProtPSA2x_InitCmdSlot,defaults de la ranura: 10400 baudios (K) o 9600 (PSA2); 4 posiciones de cabecera (K) o 2 (PSA2); origen F1
+/GestProt.dll,10009f70,CProtPSA2x_ParseCmdRecord,E/R; byte [17..18]; parámetro del PC [19..23]; baudios [29..33]; periodo [15]+[6..11]; comando encadenado [37..38]; fin [41]
+/GestProt.dll,1000a5d0,CProtPSA2x_CompactFixedPositions,marca las posiciones fijas de la cabecera que no vienen del descriptor
+/GestProt.dll,100098a0,CProtPSA2x_GetEntireReq,trama completa de un Code Com con los parámetros del PC; actualiza destino/origen
+/GestProt.dll,1000a730,CProtPSA2x_BuildRequest,copia la plantilla y rellena las posiciones libres con los parámetros (n o 0xFF = resto)
+/GestProt.dll,1000a980,CProtPSA2x_SyncAddresses,propaga cabecera/destino/origen entre comandos
+/GestProt.dll,1000aa00,CProtPSA2x_GetFollowInfo,comando encadenado: periódico (C+periodo) o simple
+/GestProt.dll,10009a10,CProtPSA2x_GetFollowMsg,trama del comando encadenado y su periodo (tabla +0x7707)
+/GestProt.dll,10009a90,CProtPSA2x_GetInfosProt,destino y origen en texto %02X
+/GestProt.dll,10009b20,CProtPSA2x_GetBaudRate,velocidad de la ranura del comando de fin ([4..5] del C_*)
+/GestProt.dll,10006e10,CProtPSA2x_PrepareResp,valida el principio de la respuesta con los bytes R y quita la cabecera
+/GestProt.dll,1000a880,CProtPSA2x_MatchAndStripResp,compara con los bytes esperados y copia desde el desplazamiento declarado
+/GestProt.dll,1000aa60,CProtPSA2x_GetTesterPresent,si el comando encadena uno periódico devuelve su trama y su periodo
+/GestProt.dll,10007980,CProtDOC_ctor,CAN (DiagOnCan) objeto 0x796E B
+/GestProt.dll,100079e0,CProtDOC_InitDefaults,T0..T12 por defecto; ID petición 0x6A0 respuesta 0x680; origen F1
+/GestProt.dll,10007c20,CProtDOC_GetParamValue,ID 6..0x12 = T0..T12 (CP_Bs CP_Cs CP_Br CP_Cr CP_StMin CP_P2Max ... CP_BlockSize CP_P2Star)
+/GestProt.dll,10007d20,CProtDOC_ParseBin,.PRO binario: T n u16; f n u16; P n u16; Q n u32; e x; C ... con D/A (2 B) y R/V (4 B)
+/GestProt.dll,10007eb0,CProtDOC_SetTiming,'T' n u16 -> T[n]
+/GestProt.dll,10007f90,CProtDOC_SetFlag,'f' n u16 -> opción n (0 = IDs de 29 bits)
+/GestProt.dll,10007fe0,CProtDOC_SetId11,'P' n u16: 1 ID de petición; 2 ID de respuesta; 3 relleno
+/GestProt.dll,10008070,CProtDOC_SetId29,'Q' n u32: igual que P con IDs de 29 bits
+/GestProt.dll,10008130,CProtDOC_ParseCmd,'C' tipo(P/T/U) u16 periodo; Code Com; modo; luego D/A/R/V
+/GestProt.dll,100088c0,CProtDOC_FindCmdSlot,ranura por Code Com
+/GestProt.dll,100089d0,CProtDOC_InitCmdSlot,inicializa la ranura
+/GestProt.dll,10008af0,CProtDOC_ParseCmdBody,D dato fijo; A respuesta esperada; V parámetro del PC (n o FF = resto); R recepción
+/GestProt.dll,10008c80,CProtDOC_FixPeriodic,enlaza los comandos periódicos (tester present)
+/GestComm.dll,1000df90,GestComm_SendSysCmd,Fase 3: comando de sistema {00; código; AA; timeout de SUPER.PC; len}; solo si el código está en SUPER.PC; método +0xC del driver
+/GestComm.dll,1000e5f0,CDriver_GetSysCmdTimeout,timeout de la primera fila de SUPER.PC con ese código; 150 ms (0x96) si no está; sustituye al del llamante
+/GestComm.dll,1000e7d0,CDriver_ThreadPingVCI,Fase 3: cada PingTime ms manda FF con bloque 0x55 y timeout 1000 (USB); con BT_2/Ethernet manda AB 'rssi 0'
+/GestComm.dll,10029700,CUSBCommDriver_Init,Fase 3: salvo PassThru XS (tipo 8): 07 (vuelta al cargador) + Sleep(100) + 12 (salto a la aplicación)
+/GestComm.dll,10029770,CUSBCommDriver_Reset,Fase 3: solo 07 (0x77 en PassThru XS)
+/GestComm.dll,1002aa70,CUSBCommDriver_SendBootCmd,Fase 3: 07 o 0x77 según el tipo
+/GestComm.dll,1002aae0,CUSBCommDriver_BoardGetInfo,Fase 3: tipos 1/2/3 = lectura de EEPROM 09 con [00 1C]/[06 0A]/[16 06] (3 = n.º de serie); PassThru XS: textos fijos
+/GestComm.dll,10003420,GestComm_ResetAccess,comprueba acceso y llama al reinicio del router
+/GestComm.dll,1001c8e0,CRouter_ResetDriver,método +8 (reset) + +0x3C + +0x18 (cierre) del driver activo o de todos
+/GestComm.dll,10029780,CUSBCommDriver_SendCmd,trocea en MaxBlockSize (0x55 intermedios); cabecera de 12 B; timeout de SUPER.PC si Code cal 0; resta 20 al tamaño de la respuesta
+/GestComm.dll,1002a830,CUSBCommDriver_GetResult,0x222010 y copia desde resp+0x14 (sin la cabecera de 20 B)
+/GestComm.dll,1002df00,UUM_DeviceIoControl,abre; 0x22200C; si hay datos 0x222010 en seguida; 0x65/0x34-0x37 -> cable desconectado; reintenta hasta el timeout
+/GestComm.dll,1002e1a0,UUM_ReadSerialNumber,EEPROM 09 [16 06] (XS) o [00 03] (PassThru XS); respuesta de 26 B -> atoi en 0x14
+/GestComm.dll,10007a70,CASCommDriver_ConcatResponse,driver VCommAS: respuestas en varios bloques (byte 4 AA/55; ACK for response)

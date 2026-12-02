@@ -45,12 +45,12 @@ La lista completa de lo que hay que igualar. Sin ella no se puede afirmar que no
 
 - [x] **Identificar la variante del 307 del usuario**: **307 VAN** (bi-VAN/CAN; toma OBD a la izquierda del volante, tras una tapa junto a la BSI). Evidencia: frases 125554/125555 de `THESAUFR.DBZ`. Solo PP2000 (vehículo `307`); el modo experto de Diagbox pasa a nivel C
 - [ ] Motor, año y caja (manual o AL4) del coche del usuario, de la ficha técnica o del VIN, para decidir qué inyección, BSI (224/413/871) y caja se estudian primero
-- [ ] Generar un primer `docs/paridad.csv` **desde los datos**: árboles `menu/*.S` de PP2000, primero del 307 VAN (`307`) y después del 307 CAN (`T5_CAN`), con los textos de `THESAUFR.DBZ`
+- [x] Generar un primer `docs/paridad.csv` **desde los datos** con `tools/fase2_paridad.py`: 1.515 filas del 307 VAN y 1.264 del CAN; en git solo códigos, los textos van a `db/local/paridad_textos.csv` (`docs/02-mapa-funcional/README.md`)
 - [ ] Laboratorio: la VM arranca en este Linux (VMware Player o VirtualBox) y la Lexia 3 se le pasa por USB
 - [ ] Recorrer **todos** los menús de PP2000 con el 307 conectado, centralita por centralita. Capturas de pantalla en `docs/02-mapa-funcional/`.
-- [ ] `docs/paridad.csv`: una fila por función (identificación, cada lectura de averías, cada parámetro, cada prueba de actuador, cada telecodificación, cada procedimiento)
+- [~] `docs/paridad.csv`: una fila por función (identificación, lectura y borrado de averías por centralita, cada pantalla de parámetros, cada prueba de actuador, cada telecodificación, cada procedimiento). Falta contrastarla con el recorrido de los menús en la VM y resolver las dudas del README de la fase 2
 - [ ] Contrastar con lo que dicen los datos (fase 5) y añadir lo que el menú no enseña en este coche, pero existe para otras versiones del 307
-- [ ] `docs/mejoras.md`: lo que el programa nuevo hará y PP2000 no
+- [x] `docs/mejoras.md`: lo que el programa nuevo hará y PP2000 no (primera versión; se amplía)
 
 **Entregable:** `docs/paridad.csv` completo, con la columna `encontrada` marcada.
 
@@ -60,13 +60,14 @@ Hablar con la Lexia 3 sin el software de Actia. Desbloquea todo lo demás.
 
 - [ ] Confirmar VID/PID y endpoints de la Lexia 3 del usuario (`lsusb -v -d 103a:`) y anotar su versión de firmware
 - [ ] Descriptores USB: VID/PID, endpoints, tipos de transferencia
-- [ ] `VCommUsb.dll` (x86/x64) y `GestComm.dll` (nivel A): IOCTLs 0x22200C/0x222010/0x222014 → transferencias USB; trama de 12 + 20 bytes, paquetes de 251 bytes, checksum (ya esbozado en `drivers-usb.md`)
-- [ ] Descriptores de protocolo `C_*.68k` / `P_*.68K` / `P_*.PRO` (texto en GPC `PROTOCOL`, **no son código 68000**) y `SUPER.PC`: semántica de cada campo con `GestProt.dll` (nivel A), para escribir descriptores propios (`docs/01-arquitectura/comunicacion.md`)
+- [~] (análisis estático hecho en `docs/03-interfaz-lexia3/spec.md`; falta la captura) `VCommUsb.dll` (x86/x64) y `GestComm.dll` (nivel A): IOCTLs 0x22200C/0x222010/0x222014 → transferencias USB; trama de 12 + 20 bytes, paquetes de 251 bytes, checksum (ya esbozado en `drivers-usb.md`)
+- [~] (gramática en `docs/03-interfaz-lexia3/descriptores.md`; falta probar un descriptor generado) Descriptores de protocolo `C_*.68k` / `P_*.68K` / `P_*.PRO` (texto en GPC `PROTOCOL`, **no son código 68000**) y `SUPER.PC`: semántica de cada campo con `GestProt.dll` (nivel A), para escribir descriptores propios (`docs/01-arquitectura/comunicacion.md`)
 - [ ] Al capturar, activar en la VM la traza `DbgOut.txt` de PP2000 (`Stream32.ini`, `FileOutput=yes`) para cuadrar cada trama USB con la llamada que la origina
 - [ ] Capturas USB de operaciones conocidas: en bruto en `captures/raw/` (fuera de git) y cada una con su nota en `captures/`
 - [ ] `tools/decode_lexia3.py`: decodificador de capturas que cuadre con el código
-- [ ] Catálogo de comandos de la interfaz: versión, reset, K-line, CAN, tensión, LEDs, firmware
-- [ ] `proto/lexia3.py` (pyusb) funcionando en Linux y en Windows 10/11 x64 con WinUSB
+- [~] Catálogo de comandos de la interfaz: versión, reset, K-line, CAN, tensión, LEDs, firmware (`spec.md`; los de firmware, EEPROM y número de serie, solo identificados y bloqueados)
+- [~] `proto/lexia3_frames.py`: tramas y lista blanca de comandos, con 23 pruebas (sin E/S USB)
+- [ ] `proto/lexia3.py` (pyusb) funcionando en Linux y en Windows 10/11 x64 con WinUSB, sobre `lexia3_frames.py`
 
 **Entregable:** `docs/03-interfaz-lexia3/spec.md` + prototipo.
 
@@ -143,3 +144,5 @@ El corazón de la paridad: todo lo que PP2000 sabe de cada centralita del 307.
 | 2026-12-01 | 0 | Análisis en paralelo (drivers/USB, PP2000, Diagbox, registro) y triaje de los 3.023 binarios: A 76 · B 246 · C 2.701 | `docs/00-inventario/README.md` |
 | 2026-12-01 | 2 | El coche del usuario es un **307 VAN** (toma OBD junto a la BSI). PP2000 solo usa `GestComm.dll` de Diagbox, así que el modo experto (solo 307 CAN) pasa a C: A 10 · B 113 · C 2.900 | `docs/00-inventario/triage_variante_van.csv` |
 | 2026-12-02 | 1 | Arquitectura de PP2000 (3 análisis en paralelo): WINCAD es un intérprete genérico; la Lexia hace el enlace con descriptores de texto que pueden ser propios; los CAL VAN llevan la decodificación en tablas extraíbles. Triaje: A 11 · B 112 · C 2.900 | `docs/01-arquitectura/README.md` |
+| 2026-12-02 | 2 | Matriz de paridad generada desde los datos: 1.515 funciones del 307 VAN (62 fuera de alcance) y 1.264 del CAN | `docs/02-mapa-funcional/README.md` |
+| 2026-12-02 | 3 | Especificación estática de la Lexia 3: enlace USB, comandos de sistema y gramática de los descriptores (se pueden generar propios); `proto/lexia3_frames.py` con lista blanca | `docs/03-interfaz-lexia3/spec.md` |

@@ -37,6 +37,8 @@ Para sacar más ficheros de la imagen sin montarla:
   - `WINCAD` es un **intérprete genérico** de árboles (formato en `formato-arbdiag.md`) y llama a los CAL solo por nombre de función.
   - **La Lexia hace el enlace** (init, KWP2000, tiempos, *tester present*, pasarela BSI) a partir de descriptores de texto `C_*.68k`/`P_*.68K` guardados en GPC `PROTOCOL`. No son código 68000, y el producto puede escribir los suyos.
   - Los CAL VAN llevan la **decodificación en tablas extraíbles** (LID, bit → avería, fórmulas). Las tramas son plantillas de GPC `COMMAND`.
+- **Fase 2:** `docs/paridad.csv` lo genera `tools/fase2_paridad.py`. Se vuelve a ejecutar en vez de editar a mano las columnas de identidad; conserva las etapas y las notas. Textos legibles en `db/local/paridad_textos.csv`.
+- **Fase 3:** especificación de la Lexia en `docs/03-interfaz-lexia3/`. Toda trama hacia la Lexia pasa por `proto/lexia3_frames.py`, que bloquea firmware, EEPROM y número de serie.
 - Las herramientas de lectura ya escritas están en `tools/` (`pp2000_*.py`, `diagbox_*.py`, `drivers_usb_pe.py`, `registry_dump.py`): reutilizarlas antes de escribir otras.
 
 ## Estructura
@@ -69,7 +71,7 @@ En git entra todo lo de arriba más `CLAUDE.md`, `PLAN.md`, `GUIA.md` y `PROMPTS
 4. **Datos no confiables.** Los ficheros de la VM se analizan de forma estática (REA, Ghidra, ILSpy) o dentro de la VM. Nunca se ejecutan en el host. Los scripts de análisis viven en `tools/` y se ejecutan con `python3 -I`.
 5. **Reimplementar, no copiar.** El código nuevo se escribe a partir de las especificaciones de `docs/`, no traduciendo pseudocódigo. `app/` y `db/` no incluyen binarios, DLLs ni bases de datos de PSA o Actia. Los datos de centralitas convertidos desde PSA van a `db/local/` (fuera de git) y se generan desde la instalación local del usuario.
 6. **Seguridad del vehículo.** Por defecto, solo lectura. Todo lo que escribe o actúa exige confirmación explícita del usuario en ese momento, con copia de seguridad previa del valor actual, motor parado salvo que el procedimiento diga otra cosa y batería con cargador: borrado de averías, actuadores, escrituras/telecodificación, rutinas, procedimientos, reset, acceso de seguridad y descargas.
-7. **Fuera de alcance:** inmovilizador/antiarranque, programación de llaves, odómetro y flasheo de calibraciones.
+7. **Fuera de alcance:** escribir o aprender en el inmovilizador/antiarranque, programar llaves, modificar el odómetro y flashear calibraciones. Las lecturas de estado (p. ej. si el antiarranque reconoce la llave, o el valor del odómetro) sí entran, porque solo leen.
 8. **Firmware de la Lexia 3.** No forzar actualizaciones de firmware desde Diagbox: en clones hay riesgo conocido de dejarlas inservibles. Si ocurre, se captura y se documenta.
 9. **Verdad de campo.** Una especificación no está terminada hasta que un prototipo la reproduce contra el coche o contra una captura y el resultado coincide con PP2000.
 10. **Git.** Un commit por hallazgo o paso cerrado, con un mensaje que diga qué se averiguó. Nunca se añaden ficheros de `re_work/` ni de la VM. **El repositorio es público** (GitHub): antes de cada commit, revisar que no entren ficheros ni volcados en bloque de PSA/Actia (las citas cortas como evidencia sí), claves ni datos personales (VIN, números de serie, nombres de equipo, emails).

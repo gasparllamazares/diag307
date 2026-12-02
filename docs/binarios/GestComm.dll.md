@@ -84,8 +84,26 @@
 
 Listado completo de vtables: `tools/ghidra/Fase1ComVtables.java`.
 
+## Fase 3: comandos de sistema de la interfaz
+
+Analizado en el proyecto `re_work/ghidra/fase3-interfaz/` (copia de `GestComm.dll`; los proyectos de la fase 1 no se tocan). Nombres en `tools/ghidra/fase3_if_nombres.csv`. Especificación: [spec.md](../03-interfaz-lexia3/spec.md) §7–§8.
+
+| Dirección | Nombre | Prototipo | Qué hace | Quién la llama | A quién llama | Evidencia |
+|---|---|---|---|---|---|---|
+| 0x1000df90 | `GestComm_SendSysCmd` | `bool __fastcall (u32 len, u8 código, u8 *datos, u32 *out)` (driver en ESI) | Comando de sistema `{00, código, AA, 0, timeout de SUPER.PC, len}`; no lo manda si el código no está en `SUPER.PC` | `CUSBCommDriver_Init`, `CUSBCommDriver_SendBootCmd`, `CUSBCommDriver_BoardGetInfo`, ~40 más | método +0xC del driver | `uStack_12 = 0xaa`; búsqueda en la lista de `SUPER.PC` |
+| 0x1000e5f0 | `CDriver_GetSysCmdTimeout` | `bool (u8 código, u32 *timeout)` | **Primera** fila de `SUPER.PC` con ese código; 150 ms si no está. `CUSBCommDriver_SendCmd` lo usa **siempre** que `Code cal == 0`, ignorando el *timeout* del llamante | `CUSBCommDriver_SendCmd` y otros drivers | — | `*param_2 = 0x96` |
+| 0x1000e7d0 | `CDriver_ThreadPingVCI` | `void (CDriver*)` | Cada `PingTime` ms (1000): comando `FF` con bloque **0x55** y *timeout* 1000; con `LinkType` BT_2/Ethernet manda `AB` («rssi 0») | `FUN_1000e740` (vtable +0x2C) | `SendCmdBlock`, `GetCmdBlockStatus` | `uStack_423 = 0xff; uStack_422 = 0x55` |
+| 0x10029700 | `CUSBCommDriver_Init` | `bool __thiscall (char reiniciar)` | Salvo PassThru XS (tipo 8): `07` → `Sleep(100)` → `12` | vtable +4; `_InitialiseCommBoardMVCI` → `FUN_1001c850` | `CUSBCommDriver_SendBootCmd`, `GestComm_SendSysCmd(…, 0x12, …)` | **corrige** «comando 0x12 en el tipo PassThru» de la tabla de arriba |
+| 0x10029770 | `CUSBCommDriver_Reset` | `void (char)` | Solo `07` (0x77 en PassThru XS) | vtable +8; `CRouter_ResetDriver` | `CUSBCommDriver_SendBootCmd` | — |
+| 0x1002aa70 | `CUSBCommDriver_SendBootCmd` | `bool (char)` | `07` (vuelta al cargador) o `0x77` (tipo 8) | `Init`, `Reset` | `GestComm_SendSysCmd` | `'\a'`, `'w'` |
+| 0x1002aae0 | `CUSBCommDriver_BoardGetInfo` | `void __thiscall (int tipo, u8 *out, u32 tam, T_Status*)` | Tipos 1/2/3 = **lectura de EEPROM `09`** con datos `00 1C` / `06 0A` / `16 06` (tipo 3 = n.º de serie); PassThru XS: textos fijos | vtable +0x24; `_BoardGetInfoMVCI` (0x10005aa0) tipos 1–3 | `GestComm_SendSysCmd`, `CUSBCommDriver_GetResult` | `local_5c/local_5b`; tipos 4–7 de `_BoardGetInfoMVCI` no tocan la interfaz (5 = `MaxBlockSize`) |
+| 0x10003420 | `GestComm_ResetAccess` | `void (int, char)` | Acceso y reinicio del driver | `_ResetCommBoardMVCI`, `_CleanMVCI` | `CRouter_ResetDriver` | «Acces permis» |
+| 0x1001c8e0 | `CRouter_ResetDriver` | `bool __thiscall (CRouter*, int)` | Métodos +8 (reset), +0x3C y +0x18 (cierre) del driver activo (o de todos) | `GestComm_ResetAccess`, `_Clean` | vtable | — |
+| 0x10007a70 | `CASCommDriver_ConcatResponse` | — | Driver `VCommAS` (no la Lexia por USB): respuestas en bloques con byte 4 = 0xAA/0x55 y «ACK for response» | `FUN_10006fe0` (vtable `CASCommDriver` 0x1003468c +0xC) | `DeviceIoControl` | referencia para la cabecera de respuesta (**HIPÓTESIS**) |
+
+Datos de los comandos que ya estaban en la tabla de la fase 1: `_SetPlusVBatMVCI` manda `0A` con **`03 00`** para activar y `03 01` para desactivar (ensamblador 0x100055f0–0x100055fb); `_MesureTensionMVCI` lee `[V][cV]`; `_Test_CommunicationMVCI` pone `general = 0x65` si `datos[0] == 0`. `CUSBCommDriver_SendCmd` resta 20 al tamaño de la respuesta y `CUSBCommDriver_GetResult` copia desde +0x14.
+
 ## Pendiente
 
-- Prototipo exacto de `_BoardGetInfo` (tipos de información 1, 5, 7) y de `_RemoveECU`.
-- Hilo de *ping* (`PingTime`) y su comando (fase 3, se verá en la captura).
-- Qué comando manda `_InitialiseCommBoardMVCI` (0x1001c850).
+- Prototipo exacto de `_RemoveECU`.
+- Formato de las respuestas de `FF`, `FE` y `09` (captura, fase 3).
